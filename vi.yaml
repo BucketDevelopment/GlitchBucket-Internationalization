@@ -2551,6 +2551,7 @@ giveaway:
         title: Không thể rời đi...
         description: Bạn chưa tham gia giveaway này, hoặc giveaway không tồn tại.
     customize:
+      send_mode: "Kiểu gửi hiện tại: **{}**"
       title: Chỉnh sửa tin nhắn Giveaway
       editing_part: "Bạn đang thực hiện chỉnh sửa phần **{}** của tin nhắn Giveaway. ({})"
       template_context: "Bạn đang chỉnh sửa custom message cho template **`{}`**."
@@ -2580,6 +2581,9 @@ giveaway:
       reset_embed:
         label: Đặt lại Embed
         description: Reset embed về mặc định
+      mode:
+        label: Kiểu gửi
+        description: Chọn gửi cả nội dung và embed, chỉ embed hoặc chỉ nội dung
     customize_options:
       button:
         label: Nút
@@ -2722,6 +2726,14 @@ giveaway:
         bonus:
           label: Số lượng lượt tham gia bonus (1 - 99)
           placeholder: Nhập '0' để xóa role khỏi lượt tham gia bonus
+    send_mode:
+      title: Kiểu gửi
+      label: Bot sẽ gửi phần nào?
+      description: Phần được chọn trống thì bot vẫn gửi phần còn lại, tin nhắn không bao giờ bị trống
+      options:
+        both: Nội dung và embed
+        embed: Chỉ embed
+        text: Chỉ nội dung
   commands:
     migrate: 
       description: Khôi phục giveaway từ bot khác

@@ -2551,6 +2551,7 @@ giveaway:
         title: Unable to leave...
         description: You haven't participated in this giveaway, or the giveaway does not exist.
     customize:
+      send_mode: "Current send mode: **{}**"
       title: Edit Giveaway Messages
       editing_part: "You are editing the **{}** part of giveaway messages. ({})"
       template_context: "You are customizing giveaway messages for template **`{}`**."
@@ -2645,6 +2646,9 @@ giveaway:
       reset_embed:
         label: Edit Embed
         description: Reset embed back to default
+      mode:
+        label: Send Mode
+        description: Send content and embed, embed only or content only
     customize_options:
       button:
         label: Button
@@ -2722,6 +2726,14 @@ giveaway:
         bonus:
           label: Number of bonus entrants (1 - 99)
           placeholder: Type '0' to remove the role from bonus entrants
+    send_mode:
+      title: Send Mode
+      label: What should the bot send?
+      description: If the chosen part is empty, the bot still sends the other part so the message is never blank
+      options:
+        both: Content and embed
+        embed: Embed only
+        text: Content only
   commands:
     migrate: 
       description: Restore giveaways from other bots
