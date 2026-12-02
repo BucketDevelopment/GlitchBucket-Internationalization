@@ -6042,12 +6042,12 @@ imagelink:
     failed: "Could not upload the image, please try again later."
 uwulock:
   translation:
-    locked: "**{}** has been uwu-locked for **{}**! Every message they send will now be retold in tsundere style, h-hmph! (￣^￣)"
-    self_locked: "You uwu-locked yourself for **{}**. D-don't get the wrong idea, the bot isn't doing this because it likes you! ><"
-    unlocked: "**{}** has been uwu-unlocked and can talk normally again."
+    locked: "**{}** has been uwu-locked for **{}** {}"
+    loading: "Loading cuteness model for this server, please wait a moment..."
+    unlocked: "**{}** has been uwu-unlocked {}"
     not_locked: "**{}** is not uwu-locked."
     unlock_denied: "Only the person who locked **{}** or someone with **Manage Messages** or **Timeout Members** can unlock them."
     no_permission: "You need **Manage Messages** or **Timeout Members** to use uwu-lock!"
     bot_target: "You cannot uwu-lock a bot."
     user_hierachy: "You are not higher than **{}** in the role hierarchy."
-    invalid_time: "`{}` is not a valid duration or is longer than 1 day. Try a short form like `15m`, `1h30m`, or a number of minutes like `30`."
+    invalid_time: "`{}` is not a valid duration or is longer than 1 year. Try a short form like `15m`, `1h30m`, `7d`, or a number of minutes like `30`."
