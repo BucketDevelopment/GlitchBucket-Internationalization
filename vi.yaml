@@ -3767,6 +3767,13 @@ voting:
 
           Chọn phương pháp dưới đây. Lựa chọn hiện tại: **{}**
       bot_missing_reactions: "Bot cần quyền **Add Reactions** và **Read Message History** ở kênh này để kiểm tra emoji. Hãy cấp quyền cho bot rồi thử lại nhé!"
+      emoji_input:
+        title: Thiết lập Emoji
+        description: "Gửi emoji bạn muốn dùng để vote vào kênh này nhé, emoji mặc định hay custom emoji đều được. Bot sẽ react thử vào tin nhắn của bạn để kiểm tra.\n\nHết thời gian nhập {}."
+        timeout: Đã hết thời gian nhập emoji, emoji cũ vẫn được giữ nguyên.
+      autoreact:
+        invalid_emoji: "⚠️ Bot không react được emoji {} của voting vào tin nhắn mới (emoji đã bị xóa hoặc bot không dùng được). Admin kiểm tra lại emoji trong `/voting configuration` nhé!"
+        missing_permission: "⚠️ Bot không react được emoji {} của voting vì thiếu quyền **Add Reactions** ở kênh này. Admin cấp quyền cho bot nhé!"
     participate_method:
       embed:
         title: Phương thức Tham gia
@@ -4945,6 +4952,7 @@ ticket:
     unclaim: Bỏ nhận ticket
     transcript: Bản lưu trữ
     view_transcript: Xem Transcript
+    transcript_access: Đổi người được xem
     delete: Xóa ticket
     back: Trở lại
     add_panel: Thêm một bảng (danh mục) ticket
@@ -4964,6 +4972,9 @@ ticket:
     reps_reply: Người hỗ trợ khác được phép nhắn vào ticket
     use_dropdown: Sử dụng dropdown
     panel_message: Tin nhắn ngoài bảng
+    panel_order: Sắp xếp
+    move_up: Lên
+    move_down: Xuống
     edit_embed: Sửa Embed
     edit_message_content: Sửa nội dung tin nhắn
   colors:
@@ -4997,6 +5008,7 @@ ticket:
       label: Ưu tiên
       description: Cài đặt ticket ưu tiên
   selects:
+    panel_order: Chọn bảng ticket cần di chuyển
     notification_channel: Chọn kênh thông báo thread
     category: Chọn danh mục ticket
     ticket_type: Chọn thể loại ticket
@@ -5213,6 +5225,10 @@ ticket:
       description: "Bạn đang thực hiện chỉnh sửa các bảng ticket (multi-panel). Các cài đặt hiện tại:"
       use_dropdown: "🔽 Sử dụng hộp chọn (dropdown) thay cho nút (button)"
       assigned_panels: "Các bảng ticket được gắn với multi-panel"
+    panel_order:
+      title: Sắp xếp bảng ticket
+      description: "Chọn một bảng ticket rồi bấm **Lên**/**Xuống** để đổi vị trí. Nút (hoặc lựa chọn trong dropdown) trên multi-panel sẽ hiện theo đúng thứ tự này, hãy gửi lại multi-panel sau khi sắp xếp xong nhé!"
+      empty: "Server chưa có bảng ticket nào để sắp xếp."
     panel_message:
       title: "Tin nhắn bảng: {}"
       description: "Bạn đang thực hiện chỉnh sửa tin nhắn được hiển thị ở trong bảng ticket (button {}).\nBạn có thể chỉnh embed hoặc nội dung văn bản (hoặc cả 2). Việc chỉnh embed được thực hiện thông qua **/embed editor**, và việc chỉnh nội dung văn bản được thực hiện qua **BucketScript**. Hãy bấm các nút bên dưới để chỉnh sửa."
@@ -5256,9 +5272,13 @@ ticket:
         Hãy chỉnh loại ticket ở bên dưới. Loại ticket hiện tại: `{}`
     ticket_transcript:
       title: Kênh lưu Ticket
-      description: "Bạn đang thực hiện chỉnh sửa kênh lưu ticket (Transcript Channel). Ticket khi được đóng sẽ được gửi các dữ liệu vào kênh này.\nHãy chỉnh kênh lưu ticket ở bên dưới. "
+      description: "Bạn đang thực hiện chỉnh sửa kênh lưu ticket (Transcript Channel). Ticket khi được đóng sẽ được gửi link transcript vào kênh này.\nHãy chỉnh kênh lưu ticket ở bên dưới. "
       current_channel: "Kênh lưu ticket hiện tại: <#{}>"
       not_set: "Kênh lưu ticket hiện tại: *Không có*"
+      access: "\nNgười được xem transcript: **{}**"
+      access_participants: User trong ticket và staff
+      access_everyone: Mọi người có link
+      access_note: "\n-# User có trong ticket và staff (Administrator hoặc Manage Server) luôn xem được transcript."
     ticket_name_schema:
       title: Tên Ticket
       description: "Bạn đang thực hiện chỉnh sửa tên của các ticket.\nTên ticket hiện tại: `{}`"
@@ -5428,8 +5448,8 @@ ticket:
     unclaimed: "{} đã bỏ claim ticket này."
     creating: "Đang tạo một ticket..."
     created: "Đã tạo một ticket {}."
-    transcript: "Transcript của ticket {}:"
-    transcript_dm: "Transcript của ticket `#{}` tại **{}**:"
+    transcript: "Transcript của ticket `#{}` (mở bởi **@{}**) đã được lưu, bấm nút bên dưới để xem trên dashboard nhé!"
+    transcript_dm: "Transcript của ticket `#{}` tại **{}** đã sẵn sàng, bấm nút bên dưới để xem trên dashboard nhé!"
   feedback:
     is_supporter: "Bạn không thể đánh giá ticket này, vì bạn thuộc đội ngũ hỗ trợ của {}."
     no_messages: "Bạn không thể đánh giá ticket này, vì bạn chưa nhắn bất kì tin nhắn nào vào ticket."

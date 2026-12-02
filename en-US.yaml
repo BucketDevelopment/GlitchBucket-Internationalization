@@ -3766,6 +3766,13 @@ voting:
 
           Select method below. Current option: **{}**
       bot_missing_reactions: "The bot needs **Add Reactions** and **Read Message History** in this channel to check the emoji. Please grant them and try again!"
+      emoji_input:
+        title: Set Emoji
+        description: "Send the emoji you want to use for voting in this channel, a default or custom emoji both work. The bot will react to your message to check it.\n\nInput expires {}."
+        timeout: Emoji input timed out, the old emoji is kept.
+      autoreact:
+        invalid_emoji: "⚠️ The bot could not react the voting emoji {} to new messages (the emoji was deleted or the bot cannot use it). Admins, please check the emoji in `/voting configuration`!"
+        missing_permission: "⚠️ The bot could not react the voting emoji {} because it lacks **Add Reactions** in this channel. Admins, please grant it!"
     participate_method:
       embed:
         title: Participate Method
@@ -4944,6 +4951,7 @@ ticket:
     unclaim: Unclaim Ticket
     transcript: Transcript
     view_transcript: View Transcript
+    transcript_access: Change who can view
     delete: Delete Ticket
     back: Back
     add_panel: Add a Ticket Panel
@@ -4963,6 +4971,9 @@ ticket:
     reps_reply: Other Supporters Can Reply
     use_dropdown: Use Dropdown
     panel_message: Panel Message
+    panel_order: Reorder
+    move_up: Up
+    move_down: Down
     edit_embed: Edit Embed
     edit_message_content: Edit Message Content
   colors:
@@ -4996,6 +5007,7 @@ ticket:
       label: Priority
       description: Configure priority ticket settings
   selects:
+    panel_order: Select a ticket panel to move
     notification_channel: Select thread notification channel
     category: Select Ticket Category
     ticket_type: Select Ticket Type
@@ -5212,6 +5224,10 @@ ticket:
       description: "You are editing the multi-panel settings. Current settings:"
       use_dropdown: "🔽 Use dropdown menu instead of buttons"
       assigned_panels: "Panels assigned to this multi-panel"
+    panel_order:
+      title: Reorder Ticket Panels
+      description: "Select a ticket panel, then press **Up**/**Down** to move it. Buttons (or dropdown options) on the multi-panel follow this order, so send the multi-panel again once you are done!"
+      empty: "This server has no ticket panel to reorder yet."
     panel_message:
       title: "Panel Message: {}"
       description: "You are editing the message displayed in the ticket panel (button {}).\nYou can edit the embed or the text content (or both). Embed editing is done via **/embed editor**, and text content editing is done via **BucketScript**. Click the buttons below to edit."
@@ -5258,6 +5274,10 @@ ticket:
       description: "You are editing the transcript channel. When a ticket is closed, its data will be sent to this channel.\nAdjust the transcript channel below. "
       current_channel: "Current Transcript Channel: <#{}>"
       not_set: "Current Transcript Channel: *Not set*"
+      access: "\nWho can view transcripts: **{}**"
+      access_participants: Users in the ticket and staff
+      access_everyone: Anyone with the link
+      access_note: "\n-# Users in the ticket and staff (Administrator or Manage Server) can always view transcripts."
     ticket_name_schema:
       title: Ticket Name
       description: "You are editing the name format for new tickets.\nCurrent name format: `{}`"
@@ -5428,8 +5448,8 @@ ticket:
     unclaimed: "{} has unclaimed this ticket."
     creating: "Creating a ticket..."
     created: "Created ticket {}."
-    transcript: "Transcript for ticket {}:"
-    transcript_dm: "Transcript for ticket `#{}` in **{}**:"
+    transcript: "The transcript of ticket `#{}` (opened by **@{}**) has been saved, press the button below to view it on the dashboard!"
+    transcript_dm: "The transcript of ticket `#{}` in **{}** is ready, press the button below to view it on the dashboard!"
   feedback:
     is_supporter: "You cannot rate this ticket, as you are part of the {} support team."
     no_messages: "You cannot rate this ticket, as you have not sent any messages in it."
