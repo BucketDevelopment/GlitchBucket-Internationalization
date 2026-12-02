@@ -4340,21 +4340,21 @@ moderation:
           unknown: "Bot không thể timeout **{}** ngay bây giờ. Vui lòng thử lại sau. `({})`"
           administrator: "**{}** đang có quyền **Administrator**, Discord không cho phép timeout user có quyền này. Nếu cần, bạn hãy gỡ quyền **Administrator** của user trước rồi thử lại nhé!"
         success:
-          reason: "**{}** đã bị tắt tiếng trong **{}**, với lý do: {}"
-          none: "**{}** đã bị tắt tiếng trong **{}**."
+          reason: "**{}** đã bị khóa mõm trong **{}**, với lý do: {}"
+          none: "**{}** đã bị khóa mõm trong **{}**."
     untimeout:
       description: Bỏ chặn tạm thời một thành viên
       translation:
         errors:
-          not_timed_out: "**{}** hiện không bị tắt tiếng."
+          not_timed_out: "**{}** hiện không bị khóa mõm."
           self: "Bạn không thể tự bỏ chặn mình."
           user_hierachy: "Bạn không cao hơn **{}** trong hệ thống cấp bậc role."
           owner: "Bạn không thể bỏ chặn chủ sở hữu server."
           bot_hierachy: "Bot không thể bỏ chặn **{}** do quy tắc cấp bậc Discord. Vui lòng cung cấp cho bot role cao hơn để thực hiện hành động này."
           unknown: "Bot không thể bỏ chặn **{}** ngay bây giờ. Vui lòng thử lại sau. `({})`"
         success:
-          reason: "**{}** đã được bỏ tắt tiếng, với lý do: {}"
-          none: "**{}** đã được bỏ tắt tiếng."
+          reason: "**{}** đã được bỏ khóa mõm, với lý do: {}"
+          none: "**{}** đã được bỏ khóa mõm."
     ban:
       description: Cấm một thành viên
       options:
