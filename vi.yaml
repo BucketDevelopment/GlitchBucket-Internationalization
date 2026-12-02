@@ -6041,3 +6041,13 @@ imagelink:
     not_image: "File bạn gửi không phải ảnh."
     too_large: "Ảnh vượt quá giới hạn tải lên ở đây."
     failed: "Chưa tải ảnh lên được, bạn thử lại sau nhé."
+uwulock:
+  translation:
+    locked: "**{}** đã bị uwu-lock trong **{}**! Từ giờ mọi tin nhắn của user sẽ được bot nói lại theo giọng tsundere, h-hmph! (￣^￣)"
+    self_locked: "Bạn đã tự uwu-lock mình trong **{}**. Đ-đừng hiểu lầm, bot nói giọng tsundere giúp bạn không phải vì thích bạn đâu nhé! ><"
+    unlocked: "**{}** đã được mở uwu-lock, giờ có thể nói chuyện bình thường rồi."
+    not_locked: "**{}** hiện không bị uwu-lock."
+    unlock_denied: "Chỉ người đã lock hoặc người có quyền **Timeout Members** mới mở được uwu-lock của **{}** nhé."
+    bot_target: "Bạn không thể uwu-lock bot."
+    user_hierachy: "Bạn không cao hơn **{}** trong hệ thống cấp bậc role."
+    invalid_time: "`{}` không phải định dạng thời gian hợp lệ hoặc dài hơn 1 ngày. Bạn có thể dùng dạng ngắn như `15m`, `1h30m`, hoặc số phút như `30`."
