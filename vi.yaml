@@ -5448,7 +5448,6 @@ ticket:
     unclaimed: "{} đã bỏ claim ticket này."
     creating: "Đang tạo một ticket..."
     created: "Đã tạo một ticket {}."
-    transcript: "Transcript của ticket `#{}` (mở bởi **@{}**) đã được lưu, bấm nút bên dưới để xem trên dashboard nhé!"
     transcript_dm: "Transcript của ticket `#{}` tại **{}** đã sẵn sàng, bấm nút bên dưới để xem trên dashboard nhé!"
   feedback:
     is_supporter: "Bạn không thể đánh giá ticket này, vì bạn thuộc đội ngũ hỗ trợ của {}."

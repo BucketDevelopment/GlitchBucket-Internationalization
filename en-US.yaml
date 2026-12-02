@@ -5448,7 +5448,6 @@ ticket:
     unclaimed: "{} has unclaimed this ticket."
     creating: "Creating a ticket..."
     created: "Created ticket {}."
-    transcript: "The transcript of ticket `#{}` (opened by **@{}**) has been saved, press the button below to view it on the dashboard!"
     transcript_dm: "The transcript of ticket `#{}` in **{}** is ready, press the button below to view it on the dashboard!"
   feedback:
     is_supporter: "You cannot rate this ticket, as you are part of the {} support team."
