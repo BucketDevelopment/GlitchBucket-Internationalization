@@ -1,4 +1,13 @@
 common:
+  dashboard_notice:
+    embeds: "**NEW:** You can now create and edit embeds on the dashboard [here](https://bot.tudubucket.dev/dashboard/?to=/:server/bucketscript/embeds)!"
+    autoresponder: "**NEW:** You can now manage autoresponders on the dashboard [here](https://bot.tudubucket.dev/dashboard/?to=/:server/autoresponder)!"
+    greeting: "**NEW:** You can now edit the greeting message on the dashboard [here](https://bot.tudubucket.dev/dashboard/?to=/:server/greeting)!"
+    farewell: "**NEW:** You can now edit the farewell message on the dashboard [here](https://bot.tudubucket.dev/dashboard/?to=/:server/farewell)!"
+    sticky: "**NEW:** You can now edit sticky messages on the dashboard [here](https://bot.tudubucket.dev/dashboard/?to=/:server/sticky)!"
+    layouts: "**NEW:** You can now build layouts with drag and drop on the dashboard [here](https://bot.tudubucket.dev/dashboard/?to=/:server/bucketscript/layouts)!"
+    buttons: "**NEW:** You can now create and edit buttons on the dashboard [here](https://bot.tudubucket.dev/dashboard/?to=/:server/bucketscript/buttons)!"
+    selects: "**NEW:** You can now create and edit select menus on the dashboard [here](https://bot.tudubucket.dev/dashboard/?to=/:server/bucketscript/selects)!"
   vote_required: |
     `🎫` This command is available to voted users only!
     `💖` **[`Click here to vote`](https://redirect.tudubucket.dev/?url=https%3A%2F%2Ftop.gg%2Fbot%2F1103932552701550622%2Fvote%3Fsource%3Dcommand_forbidden)**
@@ -2555,6 +2564,7 @@ giveaway:
       title: Edit Giveaway Messages
       editing_part: "You are editing the **{}** part of giveaway messages. ({})"
       template_context: "You are customizing giveaway messages for template **`{}`**."
+      dashboard: "**NEW:** You can now edit giveaway custom messages on the dashboard [here](https://bot.tudubucket.dev/dashboard/?to=/:server/giveaways)!"
       description: "You are customizing messages for giveaways."
       enabled: "This server currently has custom messages **ENABLED**."
       disabled: "This server currently has custom messages **DISABLED**."
@@ -5152,6 +5162,8 @@ ticket:
       option_blacklist: Blacklist
       option_blacklist_description: Block any role from creating tickets
   embeds:
+    dashboard_settings: "**NEW:** You can now edit ticket settings on the dashboard [here](https://bot.tudubucket.dev/dashboard/?to=/:server/ticket/settings)!"
+    dashboard_panels: "**NEW:** You can now edit ticket panels and the multi-panel on the dashboard [here](https://bot.tudubucket.dev/dashboard/?to=/:server/ticket/panels)!"
     mode_manage:
       title: Ticket Mode
       channel_mode: "You are editing the ticket mode for panel {} **{}**.\n\nCurrent mode: `CHANNEL`. The bot will create a new channel in the panel category for each ticket."

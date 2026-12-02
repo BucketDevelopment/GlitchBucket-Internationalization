@@ -1,4 +1,13 @@
 common:
+  dashboard_notice:
+    embeds: "**MỚI:** Hiện giờ bạn đã có thể tạo và sửa embed trên dashboard [tại đây](https://bot.tudubucket.dev/dashboard/?to=/:server/bucketscript/embeds)!"
+    autoresponder: "**MỚI:** Hiện giờ bạn đã có thể quản lí autoresponder trên dashboard [tại đây](https://bot.tudubucket.dev/dashboard/?to=/:server/autoresponder)!"
+    greeting: "**MỚI:** Hiện giờ bạn đã có thể sửa tin nhắn chào mừng trên dashboard [tại đây](https://bot.tudubucket.dev/dashboard/?to=/:server/greeting)!"
+    farewell: "**MỚI:** Hiện giờ bạn đã có thể sửa tin nhắn tạm biệt trên dashboard [tại đây](https://bot.tudubucket.dev/dashboard/?to=/:server/farewell)!"
+    sticky: "**MỚI:** Hiện giờ bạn đã có thể sửa sticky message trên dashboard [tại đây](https://bot.tudubucket.dev/dashboard/?to=/:server/sticky)!"
+    layouts: "**MỚI:** Hiện giờ bạn đã có thể tạo và sửa layout bằng kéo thả trên dashboard [tại đây](https://bot.tudubucket.dev/dashboard/?to=/:server/bucketscript/layouts)!"
+    buttons: "**MỚI:** Hiện giờ bạn đã có thể tạo và sửa button trên dashboard [tại đây](https://bot.tudubucket.dev/dashboard/?to=/:server/bucketscript/buttons)!"
+    selects: "**MỚI:** Hiện giờ bạn đã có thể tạo và sửa select menu trên dashboard [tại đây](https://bot.tudubucket.dev/dashboard/?to=/:server/bucketscript/selects)!"
   vote_required: |
     `🎫` Lệnh này chỉ dành cho những người đã vote cho bot!
     `💖` **[`Bấm vào đây để vote`](https://redirect.tudubucket.dev/?url=https%3A%2F%2Ftop.gg%2Fbot%2F1103932552701550622%2Fvote%3Fsource%3Dcommand_forbidden)**
@@ -2555,6 +2564,7 @@ giveaway:
       title: Chỉnh sửa tin nhắn Giveaway
       editing_part: "Bạn đang thực hiện chỉnh sửa phần **{}** của tin nhắn Giveaway. ({})"
       template_context: "Bạn đang chỉnh sửa custom message cho template **`{}`**."
+      dashboard: "**MỚI:** Hiện giờ bạn đã có thể sửa custom message cho giveaway trên dashboard [tại đây](https://bot.tudubucket.dev/dashboard/?to=/:server/giveaways)!"
       description: "Bạn đang thực hiện custom message cho các giveaway."
       enabled: "Server hiện đang **BẬT** custom message."
       disabled: "Server hiện đang **TẮT** custom message."
@@ -5153,6 +5163,8 @@ ticket:
       option_blacklist: Blacklist
       option_blacklist_description: Chặn một role bất kì khỏi tạo ticket
   embeds:
+    dashboard_settings: "**MỚI:** Hiện giờ bạn đã có thể chỉnh cài đặt ticket trên dashboard [tại đây](https://bot.tudubucket.dev/dashboard/?to=/:server/ticket/settings)!"
+    dashboard_panels: "**MỚI:** Hiện giờ bạn đã có thể sửa bảng ticket và multi-panel trên dashboard [tại đây](https://bot.tudubucket.dev/dashboard/?to=/:server/ticket/panels)!"
     mode_manage:
       title: Chế độ ticket
       channel_mode: "Bạn đang chỉnh chế độ ticket của bảng ticket {} **{}**.\n\nChế độ hiện tại: `CHANNEL`. Bot sẽ tạo 1 kênh mới trong category của bảng ticket cho mỗi ticket."
