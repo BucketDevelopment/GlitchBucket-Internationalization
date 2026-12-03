@@ -5983,8 +5983,8 @@ premium:
     ticket_concurrent: "Ticket mở cùng lúc mỗi thành viên"
     form_submission: "Lượt gửi form mỗi thành viên"
     select_option: "Lựa chọn mỗi select"
-     uwulock_user: "User bị uwu-lock cùng lúc"
-     uwulock_chat: "Kênh bị uwu-lock cùng lúc"
+    uwulock_user: "User bị uwu-lock cùng lúc"
+    uwulock_chat: "Kênh bị uwu-lock cùng lúc"
 purge:
   commands:
     group_description: "Xóa hàng loạt tin nhắn trong kênh"
@@ -6054,3 +6054,7 @@ uwulock:
     bot_target: "Bạn không thể uwu-lock bot."
     user_hierachy: "Bạn không cao hơn **{}** trong hệ thống cấp bậc role."
     invalid_time: "`{}` không phải định dạng thời gian hợp lệ hoặc dài hơn 1 năm. Bạn có thể dùng dạng ngắn như `15m`, `1h30m`, `7d`, hoặc số phút như `30`."
+    chat_limit: "Server đã dùng hết **{0}/{1}** kênh uwu-lock của plan hiện tại rồi. Bạn có muốn bỏ uwu-lock ở {2} để chuyển sang {3} không?"
+    replace_button: "Chuyển kênh"
+    cancel_button: "Hủy"
+    replace_cancelled: "Đã hủy, uwu-lock vẫn giữ nguyên ở kênh cũ nhé."

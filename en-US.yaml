@@ -5982,8 +5982,8 @@ premium:
     ticket_concurrent: "Concurrent tickets per member"
     form_submission: "Form submissions per member"
     select_option: "Options per select"
-     uwulock_user: "Users uwu-locked at once"
-     uwulock_chat: "Channels uwu-locked at once"
+    uwulock_user: "Users uwu-locked at once"
+    uwulock_chat: "Channels uwu-locked at once"
 purge:
   commands:
     group_description: "Bulk delete messages in this channel"
@@ -6053,3 +6053,7 @@ uwulock:
     bot_target: "You cannot uwu-lock a bot."
     user_hierachy: "You are not higher than **{}** in the role hierarchy."
     invalid_time: "`{}` is not a valid duration or is longer than 1 year. Try a short form like `15m`, `1h30m`, `7d`, or a number of minutes like `30`."
+    chat_limit: "This server has used all **{0}/{1}** uwu-locked channels of its plan. Do you want to unlock {2} and move it to {3}?"
+    replace_button: "Move"
+    cancel_button: "Cancel"
+    replace_cancelled: "Cancelled, the old channel stays uwu-locked."
