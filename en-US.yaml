@@ -5982,6 +5982,8 @@ premium:
     ticket_concurrent: "Concurrent tickets per member"
     form_submission: "Form submissions per member"
     select_option: "Options per select"
+     uwulock_user: "Users uwu-locked at once"
+     uwulock_chat: "Channels uwu-locked at once"
 purge:
   commands:
     group_description: "Bulk delete messages in this channel"

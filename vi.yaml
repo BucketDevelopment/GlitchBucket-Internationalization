@@ -5983,6 +5983,8 @@ premium:
     ticket_concurrent: "Ticket mở cùng lúc mỗi thành viên"
     form_submission: "Lượt gửi form mỗi thành viên"
     select_option: "Lựa chọn mỗi select"
+     uwulock_user: "User bị uwu-lock cùng lúc"
+     uwulock_chat: "Kênh bị uwu-lock cùng lúc"
 purge:
   commands:
     group_description: "Xóa hàng loạt tin nhắn trong kênh"
