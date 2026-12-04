@@ -302,6 +302,19 @@ logging:
         user: "User"
         role: "Role"
         deleted_role: "Role Deleted"
+      warning_sent:
+        title: "🎨 Custom Role Warning Sent"
+        role: "Role"
+        author: "Author"
+        channel: "Warning Channel"
+      warning_failed:
+        title: "🎨 Custom Role Warning Failed"
+        role: "Role"
+        author: "Author"
+        channel: "Warning Channel"
+        reason: "Reason"
+        no_role: "The role was deleted"
+        no_channel: "The warning channel was deleted"
     donation:
       received:
         title: "💰 Donation Received"

@@ -291,7 +291,7 @@ logging:
         title: "🎨 Tạo Custom Role"
         user: "Người Tạo"
         role: "Role"
-        author: "Tác giả"
+        author: "Author"
       edit:
         title: "🎨 Sửa Custom Role"
         user: "Người Sửa"
@@ -302,6 +302,19 @@ logging:
         user: "Người Xóa"
         role: "Role"
         deleted_role: "Bị Xóa?"
+      warning_sent:
+        title: "🎨 Đã gửi cảnh báo Custom Role"
+        role: "Role"
+        author: "Author"
+        channel: "Kênh cảnh báo"
+      warning_failed:
+        title: "🎨 Không gửi được cảnh báo Custom Role"
+        role: "Role"
+        author: "Author"
+        channel: "Kênh cảnh báo"
+        reason: "Lý do"
+        no_role: "Role đã bị xóa"
+        no_channel: "Kênh cảnh báo đã bị xóa"
     donation:
       received:
         title: "💰 Nhận Donation"
