@@ -6059,6 +6059,7 @@ imagelink:
 uwulock:
   translation:
     locked: "**{}** đã bị uwu-lock trong **{}** {}"
+    locked_forever: "**{}** đã bị uwu-lock **vĩnh viễn** {}"
     loading: "Đang load model cute dễ thw cho server này, chờ một xíu..."
     unlocked: "**{}** đã được mở uwu-lock {}"
     not_locked: "**{}** hiện không bị uwu-lock."
@@ -6066,8 +6067,13 @@ uwulock:
     no_permission: "Bạn cần quyền **Manage Messages** hoặc **Timeout Members** để dùng uwu-lock nhé!"
     bot_target: "Bạn không thể uwu-lock bot."
     user_hierachy: "Bạn không cao hơn **{}** trong hệ thống cấp bậc role."
-    invalid_time: "`{}` không phải định dạng thời gian hợp lệ hoặc dài hơn 1 năm. Bạn có thể dùng dạng ngắn như `15m`, `1h30m`, `7d`, hoặc số phút như `30`."
+    invalid_time: "`{}` không phải định dạng thời gian hợp lệ hoặc dài hơn 1 năm. Bạn có thể dùng dạng ngắn như `15m`, `1h30m`, `7d`, số phút như `30`, hoặc `vv` để lock vĩnh viễn."
     chat_limit: "Server đã dùng hết **{0}/{1}** kênh uwu-lock của plan hiện tại rồi. Bạn có muốn bỏ uwu-lock ở {2} để chuyển sang {3} không?"
     replace_button: "Chuyển kênh"
     cancel_button: "Hủy"
     replace_cancelled: "Đã hủy, uwu-lock vẫn giữ nguyên ở kênh cũ nhé."
+    unlockall_none: "Server hiện không có ai hay kênh nào bị uwu-lock cả."
+    unlockall_confirm: "Bạn có chắc muốn mở toàn bộ **{}** uwu-lock (cả user lẫn kênh) trong server không? Bấm nút bên dưới rồi nhập mã để xác nhận nhé."
+    unlockall_button: "Mở tất cả"
+    unlockall_done: "Đã mở toàn bộ **{}** uwu-lock trong server {}"
+    unlockall_cancelled: "Đã hủy, mọi uwu-lock vẫn giữ nguyên nhé."

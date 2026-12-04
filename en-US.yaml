@@ -6058,6 +6058,7 @@ imagelink:
 uwulock:
   translation:
     locked: "**{}** has been uwu-locked for **{}** {}"
+    locked_forever: "**{}** has been uwu-locked **permanently** {}"
     loading: "Loading cuteness model for this server, please wait a moment..."
     unlocked: "**{}** has been uwu-unlocked {}"
     not_locked: "**{}** is not uwu-locked."
@@ -6065,8 +6066,13 @@ uwulock:
     no_permission: "You need **Manage Messages** or **Timeout Members** to use uwu-lock!"
     bot_target: "You cannot uwu-lock a bot."
     user_hierachy: "You are not higher than **{}** in the role hierarchy."
-    invalid_time: "`{}` is not a valid duration or is longer than 1 year. Try a short form like `15m`, `1h30m`, `7d`, or a number of minutes like `30`."
+    invalid_time: "`{}` is not a valid duration or is longer than 1 year. Try a short form like `15m`, `1h30m`, `7d`, a number of minutes like `30`, or `perm` to lock permanently."
     chat_limit: "This server has used all **{0}/{1}** uwu-locked channels of its plan. Do you want to unlock {2} and move it to {3}?"
     replace_button: "Move"
     cancel_button: "Cancel"
     replace_cancelled: "Cancelled, the old channel stays uwu-locked."
+    unlockall_none: "Nobody and no channel in this server is uwu-locked right now."
+    unlockall_confirm: "Are you sure you want to remove all **{}** uwu-locks (users and channels) in this server? Press the button below and enter the code to confirm."
+    unlockall_button: "Unlock all"
+    unlockall_done: "Removed all **{}** uwu-locks in this server {}"
+    unlockall_cancelled: "Cancelled, every uwu-lock stays as it is."
