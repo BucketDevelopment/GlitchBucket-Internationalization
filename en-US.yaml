@@ -181,6 +181,7 @@ common:
       ```ansi
       {}```
       Please provide all required elements and try again. The command will only be processed when all required parameters are provided.
+    no_hint: There is no hint for this parameter yet.
     invalid_argument: |
       Invalid argument **`{}`**: 
       ```ansi

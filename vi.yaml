@@ -172,6 +172,7 @@ common:
       ```ansi
       {}```
       Hãy bổ sung đầy đủ phần tử và thử lại. Lệnh chỉ được xử lý khi tất cả các tham số bắt buộc được cung cấp.
+    no_hint: Lệnh này chưa có gợi ý cho tham số này.
     invalid_argument: |
       Tham số đã nhập **chưa chính xác** **`{}`**: 
       ```ansi
