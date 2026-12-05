@@ -2072,6 +2072,7 @@ customrole:
           mentionable:
             text: "🔔 Mentionable"
             placeholder: Set mentionable permission…
+            description: Lets everyone in the server ping your role.
       views:
         perm_options:
           allow:

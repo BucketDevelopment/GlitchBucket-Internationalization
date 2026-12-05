@@ -2071,6 +2071,7 @@ customrole:
           mentionable:
             text: "🔔 Được Đề Cập"
             placeholder: Đặt quyền đề cập…
+            description: Bật để mọi người trong server có thể ping role của bạn.
       views:
         perm_options:
           allow:
