@@ -4,6 +4,7 @@ common:
     autoresponder: "**NEW:** You can now manage autoresponders on the dashboard [here](https://bot.tudubucket.dev/dashboard/?to=/:server/autoresponder)!"
     greeting: "**NEW:** You can now edit the greeting message on the dashboard [here](https://bot.tudubucket.dev/dashboard/?to=/:server/greeting)!"
     farewell: "**NEW:** You can now edit the farewell message on the dashboard [here](https://bot.tudubucket.dev/dashboard/?to=/:server/farewell)!"
+    boost: "**NEW:** You can now edit the boost message on the dashboard [here](https://bot.tudubucket.dev/dashboard/?to=/:server/boost)!"
     sticky: "**NEW:** You can now edit sticky messages on the dashboard [here](https://bot.tudubucket.dev/dashboard/?to=/:server/sticky)!"
     layouts: "**NEW:** You can now build layouts with drag and drop on the dashboard [here](https://bot.tudubucket.dev/dashboard/?to=/:server/bucketscript/layouts)!"
     buttons: "**NEW:** You can now create and edit buttons on the dashboard [here](https://bot.tudubucket.dev/dashboard/?to=/:server/bucketscript/buttons)!"
@@ -2914,6 +2915,7 @@ bucketscript:
     invalid:
       greeting: Your server doesn't have any Greeting Message. Consider create one by using `/greeting message`
       farewell: Your server doesn't have any Farewell Message. Consider create one by using `/farewell message`
+      boost: Your server doesn't have a Boost Message yet. Create one with `/boost set`!
     greeting:
       title: Server Greeting Message
       description:
@@ -2924,6 +2926,11 @@ bucketscript:
       description:
         missing: "### Farewell Message:\n\n{}"
         full: "### Farewell Message for <#{}>:\n\n{}"
+    boost:
+      title: Server Boost Message
+      description:
+        missing: "### Boost Message:\n\n{}"
+        full: "### Boost Message for <#{}>:\n\n{}"
     maximum_fields_reached: Maximum embed fields reached (25). You cannot add any field until you remove one.
     require_content: You need to provide embed content (title/description/field/...) for this embed before editing the color.
     invalid_input: Your previous input was invalid, make sure to follow the instruction.
@@ -3682,6 +3689,18 @@ bucketscript:
             invalid_channel: "Cannot get the configured farewell channel, please try again later..."
             missing_permission: Insufficient permissions. Make sure the bot has permissions `Send Messages`, `Embed Links`, and `Read Message History` in {}.
             successful: "The Farewell message has been sent!"
+    boost:
+      subcommands:
+        message:
+          description: Set the Boost message, sent when a member boosts the server
+        clear:
+          description: Clear Boost message
+        test:
+          description: Test Boost message
+          translation:
+            invalid_channel: "Cannot get the configured boost channel, please try again later..."
+            missing_permission: Insufficient permissions. Make sure the bot has permissions `Send Messages`, `Embed Links`, and `Read Message History` in {}.
+            successful: "The Boost message has been sent!"
 voting:
   description: Easily track votes of a voting competition!
   modals:

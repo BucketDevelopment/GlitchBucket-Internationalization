@@ -4,6 +4,7 @@ common:
     autoresponder: "**MỚI:** Hiện giờ bạn đã có thể quản lí autoresponder trên dashboard [tại đây](https://bot.tudubucket.dev/dashboard/?to=/:server/autoresponder)!"
     greeting: "**MỚI:** Hiện giờ bạn đã có thể sửa tin nhắn chào mừng trên dashboard [tại đây](https://bot.tudubucket.dev/dashboard/?to=/:server/greeting)!"
     farewell: "**MỚI:** Hiện giờ bạn đã có thể sửa tin nhắn tạm biệt trên dashboard [tại đây](https://bot.tudubucket.dev/dashboard/?to=/:server/farewell)!"
+    boost: "**MỚI:** Hiện giờ bạn đã có thể sửa tin nhắn boost trên dashboard [tại đây](https://bot.tudubucket.dev/dashboard/?to=/:server/boost)!"
     sticky: "**MỚI:** Hiện giờ bạn đã có thể sửa sticky message trên dashboard [tại đây](https://bot.tudubucket.dev/dashboard/?to=/:server/sticky)!"
     layouts: "**MỚI:** Hiện giờ bạn đã có thể tạo và sửa layout bằng kéo thả trên dashboard [tại đây](https://bot.tudubucket.dev/dashboard/?to=/:server/bucketscript/layouts)!"
     buttons: "**MỚI:** Hiện giờ bạn đã có thể tạo và sửa button trên dashboard [tại đây](https://bot.tudubucket.dev/dashboard/?to=/:server/bucketscript/buttons)!"
@@ -3027,6 +3028,7 @@ bucketscript:
     invalid:
       greeting: Server không có bất kỳ Tin nhắn Chào mừng nào. Hãy tạo một bằng cách sử dụng `/greeting message`
       farewell: Server không có bất kỳ Tin nhắn Tạm biệt nào. Hãy tạo một bằng cách sử dụng `/farewell message`
+      boost: Server chưa có Tin nhắn Boost nào. Hãy tạo một cái bằng `/boost set` nhé!
     greeting:
       title: Tin nhắn Chào mừng của Server
       description:
@@ -3037,6 +3039,11 @@ bucketscript:
       description:
         missing: "### Tin nhắn Tạm biệt: \n\n{}"
         full: "### Tin nhắn Tạm biệt cho <#{}>:**\n\n{}\n\n"
+    boost:
+      title: Tin nhắn Boost của Server
+      description:
+        missing: "### Tin nhắn Boost:\n\n{}"
+        full: "### Tin nhắn Boost cho <#{}>:\n\n{}"
     maximum_fields_reached: Đã đạt đến giới hạn field của embed (25). Bạn không thể thêm bất kỳ field nào cho đến khi bạn xóa một cái khác.
     require_content: Bạn cần cung cấp nội dung (ở bất kì vị trí nào, như tiêu đề/description/field/...) cho embed này trước khi sửa màu.
     invalid_input: Thông tin đã nhập trước đó không hợp lệ, hãy đảm bảo tuân theo hướng dẫn.
@@ -3683,6 +3690,18 @@ bucketscript:
             invalid_channel: "Không thể lấy kênh tạm biệt đã cấu hình, vui lòng thử lại sau..."
             missing_permission: Quyền không đủ. Đảm bảo rằng bot có quyền `Gửi Tin nhắn`, `Nhúng Liên kết`, và `Đọc Lịch sử Tin nhắn` trong {}.
             successful: "Tin nhắn Tạm biệt đã được gửi!"
+    boost:
+      subcommands:
+        message:
+          description: Đặt tin nhắn Boost, bot sẽ gửi khi có member boost server
+        clear:
+          description: Xóa tin nhắn Boost
+        test:
+          description: Gửi thử tin nhắn Boost
+          translation:
+            invalid_channel: "Không thể lấy kênh boost đã cấu hình, vui lòng thử lại sau..."
+            missing_permission: Không đủ quyền. Đảm bảo rằng bot có quyền `Gửi Tin nhắn`, `Nhúng Liên kết`, và `Đọc Lịch sử Tin nhắn` trong {}.
+            successful: "Tin nhắn Boost đã được gửi!"
 voting:
   description: Dễ dàng theo dõi & kiểm tra các vote trong cuộc thi vote!
   modals:
