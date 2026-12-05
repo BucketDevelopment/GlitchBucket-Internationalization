@@ -3028,7 +3028,7 @@ bucketscript:
     invalid:
       greeting: Server không có bất kỳ Tin nhắn Chào mừng nào. Hãy tạo một bằng cách sử dụng `/greeting message`
       farewell: Server không có bất kỳ Tin nhắn Tạm biệt nào. Hãy tạo một bằng cách sử dụng `/farewell message`
-      boost: Server chưa có Tin nhắn Boost nào. Hãy tạo một cái bằng `/boost set` nhé!
+      boost: Server chưa có Tin nhắn Boost nào. Hãy tạo một cái bằng `/boost set`.
     greeting:
       title: Tin nhắn Chào mừng của Server
       description:
@@ -3703,178 +3703,178 @@ bucketscript:
             missing_permission: Không đủ quyền. Đảm bảo rằng bot có quyền `Gửi Tin nhắn`, `Nhúng Liên kết`, và `Đọc Lịch sử Tin nhắn` trong {}.
             successful: "Tin nhắn Boost đã được gửi!"
 voting:
-  description: Dễ dàng theo dõi & kiểm tra các vote trong cuộc thi vote!
+  description: Theo dõi và kiểm tra lượt vote của event
   modals:
     emoji:
       title: Emoji
       label: Emoji
-      placeholder: Dán Unicode icon hoặc Custom Emoji ở đây
+      placeholder: Dán emoji Unicode hoặc custom emoji của server vào đây
     messages:
       title: Tin nhắn
       label: Số lượng
-      placeholder: Để trống để không giới hạn số lượng tin nhắn, tối đa 99
+      placeholder: Để trống nếu không giới hạn số tin nhắn, tối đa 99
     duration:
       title: Thời lượng
       label: Thời lượng
-      placeholder: 'Chỉ định thời lượng theo định dạng ngắn (vd: 1d2h, tối đa 60d) hoặc số giây (vd: 86400)'
+      placeholder: 'Nhập thời lượng dạng rút gọn (ví dụ: 1d2h, tối đa 60d) hoặc số giây (ví dụ: 86400)'
   selects:
     blacklist: Chọn role cho blacklist
     blacklist_whitelist: Chọn role cho blacklist/whitelist
   embeds:
     preparing:
       title: 'Đang chuẩn bị...'
-      description: 'Bot hiện đang chuẩn bị dữ liệu cho server này, vui lòng quay trở lại sau vài phút.'
+      description: 'Bot đang chuẩn bị dữ liệu cho server này, chờ một xíu!'
     invalid_channel:
       title: Kênh vote không hợp lệ!
-      description: "Kênh vote không hợp lệ (có thể đã bị xóa: `{}`). Nếu bạn cho rằng đây là lỗi, vui lòng thử lại sau một phút. Nếu kênh đã bị xóa, bạn cần setup một vote session mới."
+      description: "Không tìm thấy kênh vote (có thể kênh đã bị xóa: `{}`). Nếu bạn cho rằng đây là lỗi, vui lòng thử lại sau một phút. Nếu kênh đã bị xóa, bạn cần tạo một phiên vote mới."
     missing_permission:
-      title: Thiếu Quyền
-      description: "Bot thiếu quyền để đọc vote trong {}: **Quản lý Tin nhắn**, **Đọc Lịch sử Tin nhắn**, **Đọc Tin nhắn** & **Thêm Biểu tượng Reaction**.\nBạn có thể cần liên hệ với Quản trị viên Server về vấn đề này."
+      title: Thiếu quyền
+      description: "Bot cần các quyền sau trong {} để đọc lượt vote: **Manage Messages**, **Read Message History**, **View Channel** và **Add Reactions**.\nBạn có thể cần liên hệ admin của server để được cấp quyền."
   translation:
-    outdated_data: "*Dữ liệu này đã cũ và hiện bot đang làm mới dữ liệu trong nền (Thời gian bắt đầu cập nhật: {}). Hãy sử dụng lại lệnh sau vài phút để có dữ liệu mới nhất.*"
-    none_vote: "*Hiện đang không có vote hợp lệ nào trong kênh <#{}>.*"
-    none_running: Hiện không có phiên vote nào đang diễn ra trong server này.
-    require_setup: Server này chưa thiết lập bất kỳ phiên vote nào. Vui lòng chạy lệnh `/voting session setup` ít nhất một lần để lệnh này hoạt động.
+    outdated_data: "*Dữ liệu này đã cũ và bot đang cập nhật lại trong nền (bắt đầu từ {}). Vui lòng dùng lại lệnh sau vài phút để xem dữ liệu mới nhất.*"
+    none_vote: "*Hiện chưa có lượt vote hợp lệ nào trong kênh <#{}>.*"
+    none_running: Server này hiện không có phiên vote nào đang diễn ra.
+    require_setup: Server này chưa từng tạo phiên vote nào. Vui lòng dùng lệnh `/voting session start` ít nhất một lần để sử dụng lệnh này.
     cache: "Dữ liệu được cập nhật theo thời gian thực"
-    votes: Số lượt Vote
-    messages: Tin nhắn
+    votes: Lượt vote
+    messages: tin nhắn
     valid: hợp lệ
-    left: thoát
-    blacklisted: blacklisted
+    left: đã rời server
+    blacklisted: bị blacklist
     young:
       member:
-        short: "th.viên mới"
-        full: "thành viên mới"
+        short: "member mới"
+        full: "member mới vào server"
       account:
-        short: "t.khoản mới"
-        full: "tài khoản mới"
+        short: "tài khoản mới"
+        full: "tài khoản mới tạo"
     configuration:
-      regulation: Quy định Vote
-      vote_state: Phương thức Đếm vote
-      voter_requirements: Yêu cầu cho Người vote
+      regulation: Quy định vote
+      vote_state: Cách đếm vote
+      voter_requirements: Điều kiện với người vote
       participant_requirements:
-        name: Yêu cầu của Người tham gia
-        whitelist: "- Chỉ có thành viên có role <@&{}> mới được tham gia\n"
-        blacklist: "- Thành viên có role <@&{}> không được phép tham gia\n"
-        everyone: "- Tất cả mọi người đều có thể tham gia\n"
+        name: Điều kiện với người tham gia
+        whitelist: "- Chỉ member có role <@&{}> mới được tham gia\n"
+        blacklist: "- Member có role <@&{}> không được tham gia\n"
+        everyone: "- Mọi member đều có thể tham gia\n"
         messages:
-          limited: "- Mỗi người tham gia chỉ được gửi __{} tin nhắn__"
-          unlimited: "- Mỗi người tham gia có thể gửi __bất kỳ số lượng tin nhắn__"
+          limited: "- Mỗi người tham gia được gửi tối đa __{} tin nhắn__"
+          unlimited: "- Mỗi người tham gia được gửi __không giới hạn số tin nhắn__"
       state:
-        first: "> Đếm __tổng số lượt reaction__ của react đầu tiên"
-        reaction: "> Đếm __tổng số lượt reaction__ của tin nhắn"
-        member: "> Đếm __tổng số thành viên đã react__ vào tin nhắn"
-        strict: "> Chỉ đếm số lượt reaction với một emoji duy nhất ({})"
+        first: "> Đếm __tổng số reaction__ của emoji được react đầu tiên"
+        reaction: "> Đếm __tổng số reaction__ trên tin nhắn"
+        member: "> Đếm __số member đã react__ vào tin nhắn"
+        strict: "> Chỉ đếm reaction của một emoji duy nhất ({})"
     start:
-      name: Bắt đầu Phiên Bầu chọn
+      name: Bắt đầu phiên vote
       buttons:
         start: Bắt đầu
         cancel: Hủy
       embeds:
         confirmation:
-          title: Xác nhận Bắt đầu
-          description: "Bạn có muốn bắt đầu phiên này? Để dừng phiên và lưu kết quả, sử dụng `/voting session end`."
+          title: Xác nhận bắt đầu
+          description: "Bạn có chắc muốn bắt đầu phiên vote này không? Để kết thúc phiên và lưu kết quả, hãy dùng `/voting session end`."
         started:
-          title: Phiên Bầu chọn Đã bắt đầu
-          description: 'Phiên vote đã bắt đầu thành công trong <#{}>!'
+          title: Phiên vote đã bắt đầu
+          description: 'Phiên vote đã được bắt đầu trong <#{}>!'
     no_emoji:
-      short: Không có emoji trong config
-      full: Không có emoji trong cấu hình. Nhấn 'Thiết lập Emoji' dưới đây để thiết lập emoji cho phiếu vote. 
-    back: Trở lại
+      short: Chưa thiết lập emoji
+      full: Chưa thiết lập emoji. Nhấn 'Thiết lập emoji' bên dưới để chọn emoji dùng để vote.
+    back: Quay lại
     voter_requirement:
-      join: Đặt Thời gian Tham gia
-      register: Đặt Thời gian Đăng ký T.khoản
-      allow_leave: Bật/Tắt 'Cho phép người vote rời đi'
+      join: Thời gian ở trong server
+      register: Tuổi tài khoản
+      allow_leave: Bật/tắt 'Giữ vote khi người vote rời server'
       embed:
-        title: Yêu cầu Người vote
-        description: "Chọn điều kiện để đếm lượt vote. Config hiện tại:\n"
+        title: Điều kiện với người vote
+        description: "Chọn điều kiện để một lượt vote được tính. Cấu hình hiện tại:\n"
       requrement:
-        role: "- Thành viên có role <@&{}> không thể vote\n"
-        stay: "- Thành viên phải ở trong server ít nhất __{}__ để có thể vote\n"
-        register: "- Tài khoản phải được đăng ký ít nhất __{}__ để có thể vote\n"
-        leave_invalid: "- Tất cả các vote __vẫn hợp lệ__ nếu người vote rời khỏi server"
-        leave_valid: "- Tất cả các vote __sẽ không hợp lệ__ nếu người vote rời khỏi server"
+        role: "- Member có role <@&{}> không thể vote\n"
+        stay: "- Member phải ở trong server ít nhất __{}__ thì lượt vote mới được tính\n"
+        register: "- Tài khoản phải được tạo ít nhất __{}__ thì lượt vote mới được tính\n"
+        leave_invalid: "- Lượt vote __vẫn được tính__ khi người vote rời server"
+        leave_valid: "- Lượt vote __sẽ không được tính__ khi người vote rời server"
     method:
-      invalid_emoji: Server không có emoji `{}`, hoặc Unicode icon này không hợp lệ.
-      set_emoji: Thiết lập Emoji (Yêu cầu Chế độ Strict)
+      invalid_emoji: Server không có emoji `{}`, hoặc emoji Unicode này không hợp lệ.
+      set_emoji: Thiết lập emoji (chỉ dùng với Strict)
       embed:
-        title: Phương thức Đếm vote
+        title: Cách đếm vote
         description: |
-          Chọn cách thức bot đếm vote:
+          Chọn cách bot đếm lượt vote:
 
-          **First Reaction**: Đếm __tổng số lượt reaction__ của react đầu tiên,
-          **Reaction**: Đếm __tổng số lượt reaction__ của tin nhắn,
-          **Member**: Đếm __tổng số member đã react__ vào tin nhắn,
-          **Strict**: Chỉ đếm số lượt reaction với một emoji duy nhất ({})
+          **First Reaction**: Đếm __tổng số reaction__ của emoji được react đầu tiên
+          **Reaction**: Đếm __tổng số reaction__ trên tin nhắn
+          **Member**: Đếm __số member đã react__ vào tin nhắn
+          **Strict**: Chỉ đếm reaction của một emoji duy nhất ({})
 
-          Chọn phương pháp dưới đây. Lựa chọn hiện tại: **{}**
-      bot_missing_reactions: "Bot cần quyền **Add Reactions** và **Read Message History** ở kênh này để kiểm tra emoji. Hãy cấp quyền cho bot rồi thử lại nhé!"
+          Chọn cách đếm bên dưới. Đang chọn: **{}**
+      bot_missing_reactions: "Bot cần quyền **Add Reactions** và **Read Message History** ở kênh này để kiểm tra emoji. Hãy cấp quyền cho bot rồi thử lại."
       emoji_input:
-        title: Thiết lập Emoji
-        description: "Gửi emoji bạn muốn dùng để vote vào kênh này nhé, emoji mặc định hay custom emoji đều được. Bot sẽ react thử vào tin nhắn của bạn để kiểm tra.\n\nHết thời gian nhập {}."
+        title: Thiết lập emoji
+        description: "Gửi emoji bạn muốn dùng để vote vào kênh này, emoji mặc định hay custom emoji đều được. Bot sẽ react thử vào tin nhắn của bạn để kiểm tra.\n\nHết thời gian nhập {}."
         timeout: Đã hết thời gian nhập emoji, emoji cũ vẫn được giữ nguyên.
       autoreact:
-        invalid_emoji: "⚠️ Bot không react được emoji {} của voting vào tin nhắn mới (emoji đã bị xóa hoặc bot không dùng được). Admin kiểm tra lại emoji trong `/voting configuration` nhé!"
-        missing_permission: "⚠️ Bot không react được emoji {} của voting vì thiếu quyền **Add Reactions** ở kênh này. Admin cấp quyền cho bot nhé!"
+        invalid_emoji: "⚠️ Bot không react được emoji {} của voting vào tin nhắn mới (emoji đã bị xóa hoặc bot không dùng được). Admin kiểm tra lại emoji trong `/voting configuration`."
+        missing_permission: "⚠️ Bot không react được emoji {} của voting vì thiếu quyền **Add Reactions** ở kênh này. Admin hãy cấp quyền cho bot."
     participate_method:
       embed:
-        title: Phương thức Tham gia
+        title: Cách tham gia
         description: |
-          Chọn cách thức mà các thành viên có thể tham gia vào phiên bầu chọn này:
+          Chọn ai được tham gia phiên vote này:
 
-          **Blacklist**: Tất cả các thành viên có role đã chọn không thể tham gia vào phiên bầu chọn,
-          **Whitelist**: Các thành viên cần phải có role đã chọn để tham gia vào phiên bầu chọn,
-          **Any**: Tất cả mọi người có thể tham gia vào phiên bầu chọn này
+          **Blacklist**: Member có role đã chọn không được tham gia
+          **Whitelist**: Chỉ member có role đã chọn mới được tham gia
+          **Any**: Mọi member đều có thể tham gia
 
-          Chọn phương pháp tham gia dưới đây. Lựa chọn hiện tại: **`{}`**
-      maximum_messages: Số lượng Tin nhắn Tối đa/Thành viên
+          Chọn cách tham gia bên dưới. Đang chọn: **`{}`**
+      maximum_messages: Số tin nhắn tối đa mỗi người
   commands:
     statistics:
-      description: Xem thống kê hiện tại của phiên bầu chọn
+      description: Xem thống kê của phiên vote đang diễn ra
       options:
-        sort: Sắp xếp kết quả theo thứ tự giảm dần hay không
-        user: Xem tin nhắn từ một người dùng cụ thể
-        hide_disqualified: Có ẩn những người bị loại hay không
+        sort: Sắp xếp kết quả theo số vote giảm dần
+        user: Chỉ xem tin nhắn của một user
+        hide_disqualified: Ẩn những người tham gia không hợp lệ
     detail:
-      description: Xem thống kê chi tiết của 1 tin nhắn
+      description: Xem thống kê chi tiết của một tin nhắn
       options:
-        hide_invalid: Có ẩn những người vote bị loại hay không
-        session: Chọn một phiên hoặc chỉ định ID phiên
+        hide_invalid: Ẩn những lượt vote không hợp lệ
+        session: Chọn một phiên hoặc nhập ID phiên
       translation:
-        invalid_message: Phiên bầu chọn hiện đang chạy trong server không chứa ID tin nhắn này.
+        invalid_message: Tin nhắn này không thuộc phiên vote đang diễn ra trong server.
       autocomplete:
         author: Người gửi
-        votes: Số lượng vote
+        votes: Lượt vote
     configuration:
-      description: Xem & Chỉnh sửa cấu hình bầu chọn
+      description: Xem và chỉnh sửa cấu hình vote
     history:
-      description: Xem một phiên bầu chọn trong lịch sử
+      description: Xem lại một phiên vote đã lưu
       options:
-        session: Chọn một phiên hoặc chỉ định ID phiên
-        sort: Sắp xếp kết quả theo thứ tự giảm dần hay không
-        user: Xem tin nhắn từ một người dùng cụ thể
+        session: Chọn một phiên hoặc nhập ID phiên
+        sort: Sắp xếp kết quả theo số vote giảm dần
+        user: Chỉ xem tin nhắn của một user
       translation:
-        invalid_id: Không có phiên đã lưu nào với ID `{}` trong server này.
+        invalid_id: Server này không có phiên vote nào đã lưu với ID `{}`.
     session:
-      description: Quản lý một phiên bầu chọn
+      description: Quản lý phiên vote
       subcommands:
         start:
-          description: Thiết lập một phiên bầu chọn
+          description: Bắt đầu một phiên vote
           options:
-            from_message: Chỉ định một ID tin nhắn để đếm vote từ đó. Để trống để đếm toàn bộ tin nhắn.
+            from_message: ID tin nhắn để bắt đầu đếm vote từ đó. Để trống để đếm toàn bộ tin nhắn trong kênh.
           translation:
-            missing_permission: "Bot thiếu quyền trong {} để đọc lượt vote: **`Quản lý Tin nhắn`**, **`Đọc Lịch sử Tin nhắn`**, **`Đọc Tin nhắn`** & **`Thêm Biểu tượng Reaction`**"
-            invalid_message: "ID Tin nhắn cung cấp cho {0} không hợp lệ. Đảm bảo rằng đó là một số nguyên hợp lệ và tồn tại trong {0}."
-            already_running: "Server này đã có một phiên bầu chọn đang diễn ra trong <#{}>."
+            missing_permission: "Bot cần các quyền sau trong {} để đọc lượt vote: **`Manage Messages`**, **`Read Message History`**, **`View Channel`** và **`Add Reactions`**"
+            invalid_message: "ID tin nhắn cho {0} không hợp lệ. Hãy kiểm tra lại ID và đảm bảo tin nhắn đó nằm trong {0}."
+            already_running: "Server này đã có một phiên vote đang diễn ra trong <#{}>."
         end:
-          description: Kết thúc phiên bầu chọn của server
+          description: Kết thúc phiên vote của server
           options:
-            save_data: Tùy chọn có lưu dữ liệu hay không. Sẽ mất một khoảng thời gian dài để làm mới dữ liệu và lưu
+            save_data: Có lưu kết quả vote hay không. Việc lưu có thể mất khá nhiều thời gian
           translation:
-            ending: Phiên này đang trong quá trình lưu dữ liệu, bạn có thể kiểm tra lại sau.
-            saving: Đang lưu dữ liệu, vui lòng chờ vài phút ...
-            saved: Dữ liệu đã được lưu với ID `{0}`. Để xem phiên đã lưu, sử dụng lệnh **`/voting history`** `session:{0}`.
-            bot_missing_history: "Bot cần quyền **View Channel** và **Read Message History** ở <#{}> để đọc lại các tin nhắn và lưu kết quả vote. Hãy cấp quyền cho bot rồi thử lại, hoặc kết thúc mà không lưu dữ liệu nhé!"
+            ending: Phiên vote này đang được lưu, bạn vui lòng kiểm tra lại sau.
+            saving: Đang lưu dữ liệu, vui lòng chờ trong vài phút...
+            saved: Đã lưu kết quả với ID `{0}`. Để xem lại phiên vote này, hãy dùng lệnh **`/voting history`** `session:{0}`.
+            bot_missing_history: "Bot cần quyền **View Channel** và **Read Message History** ở <#{}> để đọc lại các tin nhắn và lưu kết quả vote. Hãy cấp quyền cho bot rồi thử lại, hoặc kết thúc mà không lưu dữ liệu."
 tasks:
   description: Tạo các tác vụ tự động
   current_setting:
