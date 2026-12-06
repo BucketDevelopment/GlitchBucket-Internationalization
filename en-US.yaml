@@ -5378,6 +5378,7 @@ ticket:
         step4_complete: "`[4/4]` ✅ Created support roles {} & {}."
         complete_message: "Default setup complete. \n- To manage or add a support category, use `/ticket panel manage`\n- To edit system settings, use `/ticket configuration`\n"
         failed: "❌ Bot lacks the permissions to finish the setup, so the channels and roles it just created were removed. Please check the bot's permissions (and its role position) and try again!"
+        deleted: "❌ A channel or category the bot just created was deleted during setup, usually by an anti-nuke bot in the server. The bot has removed what it created. Please whitelist the bot in your anti-nuke bot and run `/ticket setup` again."
       missing_permissions: "❌ The bot doesn't have enough permissions to set up tickets. Please give the bot's role the following permissions and try again:"
       permissions:
         manage_channels: "- **Manage Channels**: create the category, the panel channel, the transcript channel and a private channel for each ticket"

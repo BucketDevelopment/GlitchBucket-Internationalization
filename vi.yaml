@@ -5375,6 +5375,7 @@ ticket:
         step4_complete: "`[4/4]` ✅ Tạo role hỗ trợ {} & {} hoàn tất."
         complete_message: "Khởi tạo cài đặt mặc định hoàn tất. \n- Để quản lí hoặc thêm một danh mục hỗ trợ, sử dụng `/ticket panel manage`\n- Để chỉnh sửa các cài đặt có sẵn, sử dụng `/ticket configuration`\n"
         failed: "❌ Bot không đủ quyền để hoàn tất thiết lập nên đã gỡ lại các kênh và role vừa tạo. Hãy kiểm tra quyền của bot (và vị trí role của bot) rồi thử lại nhé!"
+        deleted: "❌ Kênh hoặc category bot vừa tạo đã bị xóa ngay trong lúc thiết lập, thường là do bot anti-nuke của server. Bot đã gỡ lại những gì vừa tạo. Hãy whitelist bot trong bot anti-nuke rồi chạy lại `/ticket setup`."
       missing_permissions: "❌ Bot chưa đủ quyền để thiết lập ticket. Hãy cấp thêm cho role của bot các quyền sau rồi thử lại nhé:"
       permissions:
         manage_channels: "- **Manage Channels**: tạo category, kênh bảng ticket, kênh lưu transcript và kênh riêng cho từng ticket"
