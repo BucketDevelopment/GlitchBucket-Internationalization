@@ -5559,6 +5559,7 @@ ticket:
     max_priority_roles: "You have reached the limit of priority roles (maximum 5 roles)."
     max_questions: "You have reached the limit of questions (maximum 5 questions)."
     no_thread_channel: "Thread mode panels must be sent to a text channel. Please ask a server admin to resend the panel."
+    panel_deleted: "This ticket panel has been deleted, so tickets can no longer be opened from here. Please ask a server admin to send a new panel so you can create a ticket!"
     cooldown: "You can view another ticket's transcript <t:{}:R>"
     max_panels: "You can only have a maximum of 5 ticket panels."
     invalid_priority: "Priority must be a positive number between 1 and 99. Please re-enter."

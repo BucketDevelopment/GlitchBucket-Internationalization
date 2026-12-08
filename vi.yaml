@@ -5559,6 +5559,7 @@ ticket:
     max_priority_roles: "Bạn đã đạt giới hạn số lượng role ưu tiên (tối đa 5 role)."
     max_questions: "Bạn đã đạt giới hạn số lượng câu hỏi (tối đa 5 câu hỏi)."
     no_thread_channel: "Bảng ticket chế độ thread phải được gửi trong 1 text channel. Vui lòng báo admin của server gửi lại bảng ticket."
+    panel_deleted: "Panel ticket này đã bị xóa nên bot không thể mở ticket từ đây nữa. Hãy báo admin của server gửi lại panel mới để bạn có thể tạo ticket!"
     cooldown: "Bạn sẽ có thể xem transcript của một ticket khác {}"
     max_panels: "Bạn chỉ có thể có tối đa 5 danh mục ticket."
     invalid_priority: "Thứ tự ưu tiên cần phải là 1 số dương trong khoảng 1 đến 99, vui lòng nhập lại."
