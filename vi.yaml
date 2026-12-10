@@ -3704,6 +3704,10 @@ bucketscript:
             invalid_channel: "Không thể lấy kênh boost đã cấu hình, vui lòng thử lại sau..."
             missing_permission: Không đủ quyền. Đảm bảo rằng bot có quyền `Gửi Tin nhắn`, `Nhúng Liên kết`, và `Đọc Lịch sử Tin nhắn` trong {}.
             successful: "Tin nhắn Boost đã được gửi!"
+      translation:
+        no_system_channel: ":warning: Server chưa có system channel nên Discord sẽ không gửi thông báo boost, và bot cũng không biết khi nào có người boost. Hãy chọn một kênh ở **Server Settings > Engagement > System Messages Channel** để bot gửi được tin nhắn boost!"
+        boost_disabled: ":warning: Server đang tắt thông báo boost nên bot không biết khi nào có người boost. Hãy bật **Send a message when someone boosts this server** ở **Server Settings > Engagement** để bot gửi được tin nhắn boost!"
+        hidden_system_channel: ":warning: Bot không xem được kênh {}, là nơi Discord gửi thông báo boost, nên bot không biết khi nào có người boost. Hãy cấp quyền **View Channel** ở kênh đó cho bot để bot gửi được tin nhắn boost!"
 voting:
   description: Theo dõi và kiểm tra lượt vote của event
   modals:

@@ -3703,6 +3703,10 @@ bucketscript:
             invalid_channel: "Cannot get the configured boost channel, please try again later..."
             missing_permission: Insufficient permissions. Make sure the bot has permissions `Send Messages`, `Embed Links`, and `Read Message History` in {}.
             successful: "The Boost message has been sent!"
+      translation:
+        no_system_channel: ":warning: This server doesn't have a system channel yet, so Discord won't post boost announcements and the bot can't tell when someone boosts. Pick a channel in **Server Settings > Engagement > System Messages Channel** so the boost message can be sent!"
+        boost_disabled: ":warning: Boost announcements are turned off, so the bot can't tell when someone boosts. Turn on **Send a message when someone boosts this server** in **Server Settings > Engagement** so the boost message can be sent!"
+        hidden_system_channel: ":warning: The bot can't see {}, the channel where Discord posts boost announcements, so it can't tell when someone boosts. Give the bot **View Channel** there so the boost message can be sent!"
 voting:
   description: Easily track votes of a voting competition!
   modals:
