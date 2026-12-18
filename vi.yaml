@@ -2912,6 +2912,11 @@ giveaway:
       add: "Trước khi tham gia giveaway, hãy trả lời giúp bot câu hỏi nhỏ này: **{0} + {1}** bằng bao nhiêu?"
       subtract: "Trước khi tham gia giveaway, hãy trả lời giúp bot câu hỏi nhỏ này: **{0} - {1}** bằng bao nhiêu?"
       character: "Trước khi tham gia giveaway, hãy trả lời giúp bot câu hỏi nhỏ này: ký tự thứ **{0}** trong chuỗi `{1}` là gì?"
+      choice: "Trước khi tham gia giveaway, hãy trả lời giúp bot câu hỏi nhỏ này:"
+    full:
+      add: "{0} + {1} bằng bao nhiêu?"
+      subtract: "{0} - {1} bằng bao nhiêu?"
+      character: "Ký tự thứ {0} trong {1} là gì?"
     web:
       title: Xác minh trước khi tham gia
       button: Xác minh

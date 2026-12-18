@@ -2912,6 +2912,11 @@ giveaway:
       add: "Before entering this giveaway, please answer this quick question: what is **{0} + {1}**?"
       subtract: "Before entering this giveaway, please answer this quick question: what is **{0} - {1}**?"
       character: "Before entering this giveaway, please answer this quick question: what is character number **{0}** in `{1}`?"
+      choice: "Before entering this giveaway, please answer this quick question:"
+    full:
+      add: "What is {0} + {1}?"
+      subtract: "What is {0} - {1}?"
+      character: "What is character #{0} in {1}?"
     web:
       title: Verify before entering
       button: Verify
