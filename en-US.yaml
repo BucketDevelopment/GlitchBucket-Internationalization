@@ -2761,6 +2761,8 @@ giveaway:
         embed: Embed only
         text: Content only
   commands:
+    captcha:
+      description: Turn the giveaway entry captcha on or off for this server
     migrate: 
       description: Restore giveaways from other bots
       options:
@@ -2901,6 +2903,30 @@ giveaway:
   errors:
     user_cannot_send: "You don't have permission to send messages in {}, so you can't host a giveaway there. Please pick a channel you can send messages in."
     channel_not_found: "This giveaway's channel ({}) no longer exists or the bot can't see it. Please check the channel and the bot's **View Channel** permission."
+  captcha:
+    modal:
+      title: Verify before entering
+      label: Your answer
+      placeholder: Type your answer here
+    question:
+      add: "Before entering this giveaway, please answer this quick question: what is **{0} + {1}**?"
+      subtract: "Before entering this giveaway, please answer this quick question: what is **{0} - {1}**?"
+      character: "Before entering this giveaway, please answer this quick question: what is character number **{0}** in `{1}`?"
+    web:
+      title: Verify before entering
+      button: Verify
+      description: "To enter this giveaway, you need to verify your account on the bot's website first. Open the **[verification page]({0})**, follow the steps, then come back and press the enter button again."
+    wrong:
+      title: That answer isn't right!
+      description: You can't enter this giveaway yet. Press the enter button again to answer the question one more time.
+    toggle:
+      modal_title: Turn off giveaway captcha
+      warning: "The bot asks accounts suspected of being automated to solve a captcha when they enter a giveaway.\n\n**If you turn off the bot's default giveaway captcha, bots may enter your server's giveaways and make them unfair.**"
+      agree: I agree to turn off the giveaway captcha
+      not_agreed: You didn't tick the agreement box, so the giveaway captcha is still on.
+      too_small: This server isn't big enough to use this command yet.
+      disabled: The giveaway captcha is now off for this server. You can turn it back on anytime with `/giveaway captcha`.
+      enabled: The giveaway captcha is back on for this server. The bot will ask suspected automated accounts to solve a captcha when they enter a giveaway.
 bucketscript:
   description: "Utilities for processing dynamic messages & embeds"
   translation:

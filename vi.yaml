@@ -2761,6 +2761,8 @@ giveaway:
         embed: Chỉ embed
         text: Chỉ nội dung
   commands:
+    captcha:
+      description: Bật hoặc tắt captcha khi tham gia giveaway của server
     migrate: 
       description: Khôi phục giveaway từ bot khác
       options:
@@ -2901,6 +2903,30 @@ giveaway:
   errors:
     user_cannot_send: "Bạn không có quyền gửi tin nhắn trong {}, nên không thể tạo giveaway ở kênh đó. Hãy chọn một kênh mà bạn có thể nhắn tin nhé!"
     channel_not_found: "Kênh của giveaway này ({}) không còn tồn tại hoặc bot không thấy được kênh. Hãy kiểm tra lại kênh và quyền **View Channel** của bot nhé!"
+  captcha:
+    modal:
+      title: Xác minh trước khi tham gia
+      label: Câu trả lời của bạn
+      placeholder: Nhập câu trả lời vào đây
+    question:
+      add: "Trước khi tham gia giveaway, hãy trả lời giúp bot câu hỏi nhỏ này: **{0} + {1}** bằng bao nhiêu?"
+      subtract: "Trước khi tham gia giveaway, hãy trả lời giúp bot câu hỏi nhỏ này: **{0} - {1}** bằng bao nhiêu?"
+      character: "Trước khi tham gia giveaway, hãy trả lời giúp bot câu hỏi nhỏ này: ký tự thứ **{0}** trong chuỗi `{1}` là gì?"
+    web:
+      title: Xác minh trước khi tham gia
+      button: Xác minh
+      description: "Để tham gia giveaway này, bạn cần xác minh tài khoản trên trang web của bot trước. Hãy mở **[trang xác minh]({0})**, làm theo hướng dẫn, xong thì quay lại và bấm tham gia giveaway thêm lần nữa."
+    wrong:
+      title: Câu trả lời chưa đúng!
+      description: Bạn chưa thể tham gia giveaway này. Hãy bấm tham gia lại để trả lời câu hỏi thêm lần nữa.
+    toggle:
+      modal_title: Tắt captcha giveaway
+      warning: "Bot đang hỏi captcha những tài khoản bị nghi là tài khoản tự động khi họ tham gia giveaway.\n\n**Khi tắt captcha giveaway mặc định của bot, giveaway của server có khả năng bị bot tham gia và gây mất công bằng giveaway.**"
+      agree: Tôi đồng ý tắt captcha giveaway
+      not_agreed: Bạn chưa tick vào ô đồng ý, nên captcha giveaway vẫn đang bật.
+      too_small: Quy mô server chưa đủ để sử dụng lệnh này.
+      disabled: Đã tắt captcha giveaway cho server. Bạn có thể bật lại bất cứ lúc nào bằng lệnh `/giveaway captcha`.
+      enabled: Đã bật lại captcha giveaway cho server. Bot sẽ hỏi captcha những tài khoản bị nghi là tài khoản tự động khi họ tham gia giveaway.
 bucketscript:
   errors:
     button:
