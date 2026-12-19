@@ -2907,6 +2907,9 @@ giveaway:
     modal:
       title: Verify before entering
       label: Your answer
+      pick: Pick your answer
+      select: Choose one answer
+      numbered: Question {0}
       placeholder: Type your answer here
     question:
       add: "Before entering this giveaway, please answer this quick question: what is **{0} + {1}**?"

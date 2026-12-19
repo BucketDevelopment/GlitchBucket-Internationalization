@@ -2907,6 +2907,9 @@ giveaway:
     modal:
       title: Xác minh trước khi tham gia
       label: Câu trả lời của bạn
+      pick: Chọn đáp án của bạn
+      select: Chọn một đáp án
+      numbered: Câu hỏi {0}
       placeholder: Nhập câu trả lời vào đây
     question:
       add: "Trước khi tham gia giveaway, hãy trả lời giúp bot câu hỏi nhỏ này: **{0} + {1}** bằng bao nhiêu?"
