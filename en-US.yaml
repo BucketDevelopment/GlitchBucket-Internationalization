@@ -5942,7 +5942,7 @@ premium:
     info:
       description: "View the plan and limits of this server"
     customize:
-      description: "Change the bot's profile in this server (Premium)"
+      description: "Change the bot's profile in this server"
       embed:
         title: "Bot profile"
         description: "Pick what you want to change below, changes apply right away in this server. For a visual preview you can also edit it on the [Dashboard](<{}>)."
@@ -5956,6 +5956,7 @@ premium:
           bio: "Bio"
       select:
         placeholder: "Pick what to change"
+        locked: "Needs the Plus plan or higher"
         options:
           nick:
             label: "Display name"
@@ -6009,7 +6010,7 @@ premium:
             banner: "Banner"
             style: "Name style"
       translation:
-        premium_required: "Changing the bot's profile is a **Plus** plan perk or higher. See the plans and upgrade at <{}>!"
+        premium_required: "Changing the bot's name, avatar, banner and bio is a **Plus** plan perk or higher. See the plans and upgrade at <{}>!"
         invalid_image: "The image must be PNG, JPG, GIF or WEBP."
         image_too_large: "Images can be up to 4 MB, try a smaller one."
         missing_colors: "This effect needs **{}** colors, enter enough hex codes separated by commas (e.g. `#ff6fc2, #7cb8ff`)."

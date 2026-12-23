@@ -5943,7 +5943,7 @@ premium:
     info:
       description: "Xem plan và các giới hạn của server"
     customize:
-      description: "Đổi profile của bot trong server (Premium)"
+      description: "Đổi profile của bot trong server"
       embed:
         title: "Profile của bot"
         description: "Chọn mục bạn muốn đổi ở bên dưới, thay đổi sẽ có hiệu lực ngay trong server nhé. Muốn xem trước trực quan hơn thì bạn có thể chỉnh trên [Dashboard](<{}>)."
@@ -5957,6 +5957,7 @@ premium:
           bio: "Bio"
       select:
         placeholder: "Chọn mục muốn đổi"
+        locked: "Cần plan Plus trở lên"
         options:
           nick:
             label: "Tên hiển thị"
@@ -6010,7 +6011,7 @@ premium:
             banner: "Banner"
             style: "Name style"
       translation:
-        premium_required: "Đổi profile của bot là quyền lợi của plan **Plus** trở lên. Xem các plan và nâng cấp tại <{}> nhé!"
+        premium_required: "Đổi tên, avatar, banner và bio của bot là quyền lợi của plan **Plus** trở lên. Xem các plan và nâng cấp tại <{}>!"
         invalid_image: "Ảnh phải là PNG, JPG, GIF hoặc WEBP."
         image_too_large: "Ảnh tối đa 4 MB, bạn thử ảnh nhẹ hơn nhé."
         missing_colors: "Hiệu ứng này cần **{}** màu, hãy nhập đủ mã hex cách nhau dấu phẩy (vd: `#ff6fc2, #7cb8ff`)."
