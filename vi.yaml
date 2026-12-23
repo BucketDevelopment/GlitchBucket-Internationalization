@@ -1665,8 +1665,9 @@ module:
         title: "Đã Tắt Lệnh"
         description: "Lệnh `{}` đã được tắt trong kênh {}."
         all_title: "Đã Tắt Tất Cả Lệnh"
-        all_description: "Tất cả lệnh đã được tắt trong kênh {}."
+        all_description: "Tất cả lệnh đã được tắt trong kênh {}, trừ `enable` và `disable`."
         not_found: "Không tìm thấy lệnh `{}`."
+        immune: "Không thể tắt lệnh `{}`, vì đây là lệnh dùng để bật/tắt các lệnh khác."
 setting:
   description: Chỉnh sửa một số cài đặt
   commands:

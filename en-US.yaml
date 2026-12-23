@@ -1665,8 +1665,9 @@ module:
         title: "❌ Command Disabled"
         description: "Command `{}` has been disabled in channel {}."
         all_title: "❌ All Commands Disabled"
-        all_description: "All commands have been disabled in channel {}."
+        all_description: "All commands except `enable` and `disable` have been disabled in channel {}."
         not_found: "Command `{}` not found."
+        immune: "Command `{}` can't be disabled, since it's used to turn other commands on and off."
 setting:
   description: Edit some settings
   commands:
