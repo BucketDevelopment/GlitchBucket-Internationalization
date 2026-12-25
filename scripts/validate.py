@@ -19,7 +19,7 @@ LOCALE_FILE = re.compile(r'^[a-z]{2}(-[A-Z]{2})?\.yaml$')
 
 # (rule name, matcher on the key path, max length)
 LIMITS = [
-    ('command description', lambda p: 'commands' in p and p[-1] == 'description', 100),
+    ('command description', lambda p: 'commands' in p and p[-1] == 'description' and 'embeds' not in p[:-2], 100),
     ('option description', lambda p: 'describe' in p, 100),
     ('choice name', lambda p: 'choices' in p, 100),
     ('modal title', lambda p: 'modals' in p and p[-1] == 'title', 45),
