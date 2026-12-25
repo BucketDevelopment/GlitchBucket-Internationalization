@@ -1735,7 +1735,7 @@ quickreport:
     source:
       name: "Nguồn báo cáo"
       any: "Bất kỳ Kênh nào (Toàn bộ Server)"
-      exclude: "Loại trừ Kênh/Danh mục đã đưa vào danh sách đen"
+      exclude: "Loại trừ Kênh/Danh mục đã đưa vào blacklist"
       whitelist: "Chỉ Kênh/Danh mục đã đưa vào danh sách trắng"
     manager: "Quản lý báo cáo"
     inc_channel: "Kênh báo cáo đến"
@@ -1743,15 +1743,15 @@ quickreport:
     max_message_old: "Độ cũ tin nhắn tối đa"
     hour: "{} tiếng"
     per_user: "{} báo cáo/người dùng"
-    blacklist: "Danh sách đen báo cáo"
+    blacklist: "Blacklist báo cáo"
     bypass: "Bỏ qua báo cáo"
     on_member:
       timeout: "\n- Đối với Thành viên __Bị tắt tiếng bằng Discord__"
       muted: "\n- Đối với Thành viên __Bị tắt tiếng__ "
       leave: "\n- Đối với Thành viên __Bị cấm/Rời__"
-    blacklisted_channels: "Kênh đã đưa vào danh sách đen"
+    blacklisted_channels: "Kênh đã đưa vào blacklist"
     whitelisted_channels: "Kênh đã đưa vào danh sách trắng"
-    blacklisted_categories: "Danh mục đã đưa vào danh sách đen"
+    blacklisted_categories: "Danh mục đã đưa vào blacklist"
     whitelisted_categories: "Danh mục đã đưa vào danh sách trắng"
     auto_delete:
       name: "Tự động xóa báo cáo"
@@ -1781,14 +1781,14 @@ quickreport:
     cant_view: "Không thể truy xuất tin nhắn cụ thể, hãy đảm bảo rằng bot có thể xem {}!"
     no_self_report: "Bạn không thể tự báo cáo chính mình."
     no_bot_report: "Bạn không thể báo cáo tin nhắn của bot."
-    blacklisted: "Bạn đã bị chặn gửi báo cáo trong server này. Hãy đảm bảo rằng hiện tại bạn không bị tắt tiếng, đưa vào danh sách đen hoặc hết giờ."
+    blacklisted: "Bạn đã bị chặn gửi báo cáo trong server này. Hãy đảm bảo rằng hiện tại bạn không bị tắt tiếng, đưa vào blacklist hoặc hết giờ."
     bypassed: "Bạn không được phép báo cáo tin nhắn từ người dùng này!"
     already_reported: "Tin nhắn này đã được báo cáo!"
     not_eligible:
       non_whitelisted_category: "Bạn không được phép báo cáo tin nhắn trong danh mục không được đưa vào danh sách trắng này!"
       non_whitelisted_channel: "Bạn không được phép báo cáo tin nhắn trong kênh không được đưa vào danh sách trắng này!"
-      blacklisted_category: "Bạn không được phép báo cáo tin nhắn trong danh mục đã đưa vào danh sách đen này!"
-      blacklisted_channel: "Bạn không được phép báo cáo tin nhắn trong kênh đã đưa vào danh sách đen này!"
+      blacklisted_category: "Bạn không được phép báo cáo tin nhắn trong danh mục đã đưa vào blacklist này!"
+      blacklisted_channel: "Bạn không được phép báo cáo tin nhắn trong kênh đã đưa vào blacklist này!"
     max_concurrent_reached: "Bạn đã đạt đến tối đa **{}** báo cáo đang chờ xử lý đồng thời trong server này! Vui lòng kiểm tra các báo cáo hiện tại trong </quickreport recent:1182566872810541056> trước khi báo cáo lại."
     description: "Để tự động cập nhật báo cáo này, bạn có thể kick, ban, hoặc mute {}.\nĐể cập nhật thủ công, sử dụng lệnh </report update:1192348904184881212> "
     reporter: Người báo cáo
@@ -1868,7 +1868,7 @@ quickreport:
       options:
         action: Chọn một hành động
       choices:
-        blacklist: Danh sách đen
+        blacklist: Blacklist
         whitelist: Danh sách trắng
         serverwide: Toàn bộ Server
     update:
@@ -2463,10 +2463,27 @@ giveaway:
     participants: Người tham gia
     giveaway_participants: Những người tham gia Giveaway
     none_participants: Chưa có ai tham gia vào giveaway này cả, ;(
-    win_chance:
-      chance: "Tỉ lệ thắng của bạn: **{}%** ({}/{} lượt tham gia)"
+    entrants_view:
+      count: "{} người tham gia"
+      host: "Tổ chức bởi <@{}> • **{}** người chiến thắng"
+      ends: "Kết thúc <t:{0}:s> (<t:{0}:R>)"
+      stay: "ở trong server ít nhất **{}**"
+      has_role: "có role {}"
+      or: hoặc
+      requirements: "**Yêu cầu:** {}"
+      bypasses: "**Bỏ qua yêu cầu role:** {}"
+      multipliers: "**Bonus:** {}"
+      blacklisted_roles: "**Blacklist:** {}"
+      note: "-# Thông tin này do bot lấy từ cài đặt gốc của giveaway. Nếu tin nhắn giveaway ghi khác, hãy tin vào phần này."
+      you: Thông tin của bạn
+      chance: "Tỉ lệ thắng của bạn: **{}%**"
+      bonus: "Trong đó **{}%** là nhờ **{}** entry bonus từ role {}."
+      satisfied: "Bạn đã đáp ứng đủ yêu cầu của giveaway."
+      bypassed: "Bạn được bỏ qua yêu cầu role của giveaway nhờ role {}."
       not_joined: "Bạn chưa tham gia giveaway này."
-      disqualified: "Bạn không còn đáp ứng yêu cầu của giveaway nên sẽ không được chọn."
+      denied_blacklist: "Bạn sẽ không thể tham gia hoặc win giveaway này vì role {} của bạn nằm trong blacklist."
+      denied_role: "Bạn sẽ không thể tham gia hoặc win giveaway này vì bạn chưa có role nào trong các role yêu cầu: {}."
+      denied_stay: "Bạn sẽ không thể tham gia hoặc win giveaway này vì bạn chưa ở trong server đủ **{}**. Bạn sẽ đủ điều kiện vào <t:{}:s>."
       not_enough: "Cần ít nhất {} người tham gia đủ điều kiện để bot chọn người chiến thắng."
       loading: "Bot đang tải danh sách member để tính tỉ lệ thắng, hãy thử lại sau vài giây."
     guild_unavailable: "Để xác định người chiến thắng, bot phải truy xuất đầy đủ dữ liệu của người tham gia. Vì server này hiện không khả dụng, vui lòng thử lại sau vài phút."
@@ -2509,8 +2526,7 @@ giveaway:
       title: Không thể kết thúc giveaway...
       description: Không có đủ người tham gia để xác định winner ...
     mismatch_requirements:
-      title: Yêu cầu không khớp!
-      description: "Bạn không được phép tham gia giveaway này với lý do: {}."
+      title: Không thể tham gia giveaway!
     already_participated:
       title: Đã tham gia!
       description: 'Bạn đã tham gia giveaway này. Nếu bạn muốn rời đi, bạn có thể nhấn "Rời khỏi Giveaway" dưới đây.'
@@ -2528,7 +2544,7 @@ giveaway:
       bonus: Lượt tham gia bonus
       entrants: lượt tham gia
       bypass: Bỏ qua yêu cầu
-      blacklist: Danh sách đen
+      blacklist: Blacklist
     embed_recovered:
       title: Khôi phục giveaway thành công!
       description: "Giveaway sau đã được khôi phục: {}"
@@ -2556,10 +2572,10 @@ giveaway:
       translation:
         roles: "Role bỏ qua: Bất kỳ của"
     blacklists:
-      title: Danh sách đen Giveaway
-      description: "Chọn role để đưa vào danh sách đen từ giveaway hiện tại. Nếu thành viên có bất kỳ role nào trong lựa chọn này, họ sẽ bị đưa vào danh sách đen.\nBạn có thể chọn tối đa 10 role."
+      title: Blacklist Giveaway
+      description: "Chọn role để đưa vào blacklist từ giveaway hiện tại. Nếu thành viên có bất kỳ role nào trong lựa chọn này, họ sẽ bị đưa vào blacklist.\nBạn có thể chọn tối đa 10 role."
       translation:
-        roles: "Role trong danh sách đen: Bất kỳ của"
+        roles: "Role trong blacklist: Bất kỳ của"
     requirements:
       title: Yêu cầu Giveaway
       description: "Thêm yêu cầu để tham gia giveaway này. Thành viên sẽ đáp ứng yêu cầu nếu họ có bất kỳ role nào trong lựa chọn này.\nBạn có thể chọn tối đa 10 role yêu cầu.\nBạn cũng có thể đặt yêu cầu thời gian tham gia bằng cách nhấn vào nút."
@@ -2807,7 +2823,7 @@ giveaway:
           description: Bạn không thể tạo nhiều hơn 20 giveaway đang chạy trong server này.
         select:
           title: Chọn template
-          description: "Bạn có thể nhanh chóng tạo một giveaway với lệnh </giveaway create:1240148427967565866> với đầy đủ chức năng của </giveaway setup:1240148427967565866> bằng cách sử dụng các tham số (parameters) với độ phức tạp cao hơn, cũng như giúp bạn tạo nhiều giveaway giống nhau trong cùng 1 lúc.\n\nLệnh này dùng để thiết lập một giveaway phức tạp với các yêu cầu, danh sách đen, v.v, với một giao diện thân thiện & dễ sử dụng hơn.\nNếu bạn muốn tiếp tục, vui lòng chọn một template để bắt đầu:"
+          description: "Bạn có thể nhanh chóng tạo một giveaway với lệnh </giveaway create:1240148427967565866> với đầy đủ chức năng của </giveaway setup:1240148427967565866> bằng cách sử dụng các tham số (parameters) với độ phức tạp cao hơn, cũng như giúp bạn tạo nhiều giveaway giống nhau trong cùng 1 lúc.\n\nLệnh này dùng để thiết lập một giveaway phức tạp với các yêu cầu, blacklist, v.v, với một giao diện thân thiện & dễ sử dụng hơn.\nNếu bạn muốn tiếp tục, vui lòng chọn một template để bắt đầu:"
     end:
       description: Kết thúc một giveaway hiện có
       embeds:
@@ -3889,6 +3905,7 @@ voting:
         session: Chọn một phiên hoặc nhập ID phiên
       translation:
         invalid_message: Tin nhắn này không thuộc phiên vote đang diễn ra trong server.
+        no_votes: "*Tin nhắn này chưa có lượt vote nào để hiển thị.*"
       autocomplete:
         author: Người gửi
         votes: Lượt vote
@@ -4686,7 +4703,7 @@ quests:
         single: "- Trong kênh: {}"
         any: "- Ở **một trong các** kênh: {}"
       filter:
-        blacklist: '- Danh sách đen: '
+        blacklist: '- Blacklist: '
         whitelist: '- Danh sách trắng: '
       reset:
         timing: "- Reset: *{}*"
@@ -4742,7 +4759,7 @@ quests:
       text: Văn Bản
   selects:
     whitelist: Chọn role cho danh sách trắng
-    blacklist: Chọn role cho danh sách đen
+    blacklist: Chọn role cho blacklist
     channel: Chọn kênh
   modals:
     text:

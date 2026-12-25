@@ -2463,10 +2463,27 @@ giveaway:
     participants: Participants
     giveaway_participants: Giveaway Participants
     none_participants: No one has participated into this giveaway yet, ;(
-    win_chance:
-      chance: "Your win chance: **{}%** ({}/{} entries)"
+    entrants_view:
+      count: "{} entrants"
+      host: "Hosted by <@{}> • **{}** winner(s)"
+      ends: "Ends <t:{0}:s> (<t:{0}:R>)"
+      stay: "in the server for at least **{}**"
+      has_role: "has role {}"
+      or: or
+      requirements: "**Requirements:** {}"
+      bypasses: "**Bypass role requirement:** {}"
+      multipliers: "**Bonus:** {}"
+      blacklisted_roles: "**Blacklist:** {}"
+      note: "-# The bot reads this from the giveaway's original settings. If the giveaway message says otherwise, trust this part."
+      you: Your status
+      chance: "Your win chance: **{}%**"
+      bonus: "This includes **{}%** from **{}** bonus entries thanks to role {}."
+      satisfied: "You meet all requirements of this giveaway."
+      bypassed: "You bypass the role requirement of this giveaway thanks to role {}."
       not_joined: "You have not joined this giveaway."
-      disqualified: "You no longer meet the giveaway requirements, so you will not be picked."
+      denied_blacklist: "You cannot join or win this giveaway because your role {} is blacklisted."
+      denied_role: "You cannot join or win this giveaway because you have none of the required roles: {}."
+      denied_stay: "You cannot join or win this giveaway because you have not been in the server for **{}** yet. You will be eligible on <t:{}:s>."
       not_enough: "At least {} eligible entrants are needed for the bot to pick winners."
       loading: "The bot is loading the member list to calculate your win chance, try again in a few seconds."
     guild_unavailable: "To determine winners, we have to fetch full data of entrants. Since this server is currently unavailable, please try again in few minutes."
@@ -2509,8 +2526,7 @@ giveaway:
       title: Failed to end giveaway...
       description: There are not enough entrants to determine winners for [this giveaway]({}), ;(
     mismatch_requirements:
-      title: Requirement Mismatch!
-      description: "You are not allowed to participate in this giveaway with reason: {}."
+      title: You can't join this giveaway!
     already_participated:
       title: Already Participated!
       description: 'You have already participated in this giveaway. If you want to leave, you can click "Leave Giveaway" under here.'
@@ -3888,6 +3904,7 @@ voting:
         session: Choose a session, or specify a session ID
       translation:
         invalid_message: The current voting session does not contains this message ID.
+        no_votes: "*This message has no votes to show.*"
       autocomplete:
         author: Author
         votes: Votes
