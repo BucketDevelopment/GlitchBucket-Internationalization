@@ -2463,6 +2463,12 @@ giveaway:
     participants: Người tham gia
     giveaway_participants: Những người tham gia Giveaway
     none_participants: Chưa có ai tham gia vào giveaway này cả, ;(
+    win_chance:
+      chance: "Tỉ lệ thắng của bạn: **{}%** ({}/{} lượt tham gia)"
+      not_joined: "Bạn chưa tham gia giveaway này."
+      disqualified: "Bạn không còn đáp ứng yêu cầu của giveaway nên sẽ không được chọn."
+      not_enough: "Cần ít nhất {} người tham gia đủ điều kiện để bot chọn người chiến thắng."
+      loading: "Bot đang tải danh sách member để tính tỉ lệ thắng, hãy thử lại sau vài giây."
     guild_unavailable: "Để xác định người chiến thắng, bot phải truy xuất đầy đủ dữ liệu của người tham gia. Vì server này hiện không khả dụng, vui lòng thử lại sau vài phút."
     not_enought_entrants: 'Không có đủ người tham gia để xác định người chiến thắng cho giveaway này.'
     reroll_failed: Không thể reroll giveaway...

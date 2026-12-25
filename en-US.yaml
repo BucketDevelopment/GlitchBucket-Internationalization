@@ -2463,6 +2463,12 @@ giveaway:
     participants: Participants
     giveaway_participants: Giveaway Participants
     none_participants: No one has participated into this giveaway yet, ;(
+    win_chance:
+      chance: "Your win chance: **{}%** ({}/{} entries)"
+      not_joined: "You have not joined this giveaway."
+      disqualified: "You no longer meet the giveaway requirements, so you will not be picked."
+      not_enough: "At least {} eligible entrants are needed for the bot to pick winners."
+      loading: "The bot is loading the member list to calculate your win chance, try again in a few seconds."
     guild_unavailable: "To determine winners, we have to fetch full data of entrants. Since this server is currently unavailable, please try again in few minutes."
     not_enought_entrants: 'There are not enough entrants to determine winners for this giveaway.'
     reroll_failed: Failed to reroll giveaway...
