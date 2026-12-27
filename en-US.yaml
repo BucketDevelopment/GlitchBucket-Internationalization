@@ -1634,6 +1634,16 @@ fun:
   description: Fun commands!
   wordconnect:
     bot_missing_channel_perms: "The bot is missing permissions in {} so it can't run word connect there. Please give the bot **View Channel**, **Send Messages**, **Add Reactions** and **Read Message History** in that channel and try again!"
+  lowquality:
+    description: Turn your image into a blurry, crunchy low quality one
+    options:
+      image: The image to process, leave empty when replying to a message with an image
+      level: How bad the image should look, default normal
+    invalid_level: "The bot doesn't have that level! Please pick one of `low`, `normal`, `ultra`, `wtf` or `hi`."
+    small: "This image is too small! Please pick one with at least one side of 128px or more and try again."
+    large: "This image is too large! The bot only accepts images up to 40 megapixels, please shrink it and try again."
+    unreadable: "The bot can't read this image. The file may be broken or not an image, please try another one!"
+    failed: "The bot couldn't process this image. Please try again in a few minutes!"
   quote:
     cannot_read_message: "You don't have permission to read that message, so the bot can't quote it. Please pick a message from a channel you can see!"
   common:

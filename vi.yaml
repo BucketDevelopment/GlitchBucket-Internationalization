@@ -1635,6 +1635,16 @@ fun:
   description: mấy lệnh xàm loz
   wordconnect:
     bot_missing_channel_perms: "Bot đang thiếu quyền trong kênh {} nên chưa thể chạy nối từ ở đó. Hãy cấp cho bot các quyền **View Channel**, **Send Messages**, **Add Reactions** và **Read Message History** trong kênh này rồi thử lại!"
+  lowquality:
+    description: Biến ảnh của bạn thành ảnh low quality, vừa mờ vừa vỡ nét
+    options:
+      image: Ảnh cần xử lý, bỏ trống nếu bạn đang reply một tin nhắn có ảnh
+      level: Mức độ xấu của ảnh, mặc định là normal
+    invalid_level: "Bot không có mức này! Hãy chọn một trong các mức `low`, `normal`, `ultra`, `wtf` hoặc `hi`."
+    small: "Ảnh này nhỏ quá! Hãy chọn ảnh có ít nhất một cạnh từ 128px trở lên rồi thử lại."
+    large: "Ảnh này lớn quá! Bot chỉ nhận ảnh tối đa 40 megapixel, hãy thu nhỏ ảnh rồi thử lại."
+    unreadable: "Bot không đọc được ảnh này. File có thể bị hỏng hoặc không phải là ảnh, hãy thử một ảnh khác!"
+    failed: "Bot chưa xử lý được ảnh này. Hãy thử lại sau ít phút!"
   quote:
     cannot_read_message: "Bạn không có quyền đọc tin nhắn đó nên bot không thể quote nó. Hãy chọn một tin nhắn trong kênh mà bạn xem được!"
   common:
