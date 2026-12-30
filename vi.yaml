@@ -1640,7 +1640,10 @@ fun:
     options:
       image: Ảnh cần xử lý, bỏ trống nếu bạn đang reply một tin nhắn có ảnh
       level: Mức độ xấu của ảnh, mặc định là normal
+      blur: Độ mờ, 0 là không làm mờ, bỏ trống thì theo level
+      compress: Độ nén vỡ ảnh, 0 là không nén, bỏ trống thì theo level
     invalid_level: "Bot không có mức này! Hãy chọn một trong các mức `low`, `normal`, `ultra`, `wtf` hoặc `hi`."
+    invalid_rate: "Bot chỉ nhận `blur` là `0`, `0.5`, `1`, `2`, `3` và `compress` là `0`, `1`, `2`, `4`, `8`."
     small: "Ảnh này nhỏ quá! Hãy chọn ảnh có ít nhất một cạnh từ 128px trở lên rồi thử lại."
     large: "Ảnh này lớn quá! Bot chỉ nhận ảnh tối đa 40 megapixel, hãy thu nhỏ ảnh rồi thử lại."
     unreadable: "Bot không đọc được ảnh này. File có thể bị hỏng hoặc không phải là ảnh, hãy thử một ảnh khác!"
