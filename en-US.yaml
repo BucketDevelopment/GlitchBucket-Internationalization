@@ -1644,6 +1644,14 @@ fun:
     large: "This image is too large! The bot only accepts images up to 40 megapixels, please shrink it and try again."
     unreadable: "The bot can't read this image. The file may be broken or not an image, please try another one!"
     failed: "The bot couldn't process this image. Please try again in a few minutes!"
+  cat_wish:
+    description: Sometimes I wish I was a cat, no work, no school, just...
+    options:
+      meow: What you would do as a cat, up to 200 characters
+      togif: Send the image as a GIF, default true
+    empty: "You haven't written anything! Please tell the bot what you would do as a cat."
+    too_long: "That's too long! The bot only accepts up to 200 characters, please shorten it and try again."
+    failed: "The bot couldn't create the image. Please try again in a few minutes!"
   quote:
     cannot_read_message: "You don't have permission to read that message, so the bot can't quote it. Please pick a message from a channel you can see!"
   common:

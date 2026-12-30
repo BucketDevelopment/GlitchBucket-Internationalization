@@ -1645,6 +1645,14 @@ fun:
     large: "Ảnh này lớn quá! Bot chỉ nhận ảnh tối đa 40 megapixel, hãy thu nhỏ ảnh rồi thử lại."
     unreadable: "Bot không đọc được ảnh này. File có thể bị hỏng hoặc không phải là ảnh, hãy thử một ảnh khác!"
     failed: "Bot chưa xử lý được ảnh này. Hãy thử lại sau ít phút!"
+  cat_wish:
+    description: Ước gì được làm mèo, khỏi đi làm, khỏi đi học, chỉ cần...
+    options:
+      meow: Điều bạn muốn làm khi được làm mèo, tối đa 200 ký tự
+      togif: Gửi ảnh dưới dạng GIF, mặc định là true
+    empty: "Bạn chưa nhập nội dung! Hãy viết điều bạn muốn làm khi được làm mèo."
+    too_long: "Nội dung dài quá! Bot chỉ nhận tối đa 200 ký tự, hãy rút ngắn lại rồi thử tiếp."
+    failed: "Bot chưa tạo được ảnh. Hãy thử lại sau ít phút!"
   quote:
     cannot_read_message: "Bạn không có quyền đọc tin nhắn đó nên bot không thể quote nó. Hãy chọn một tin nhắn trong kênh mà bạn xem được!"
   common:
