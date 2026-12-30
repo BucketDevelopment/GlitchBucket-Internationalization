@@ -1638,7 +1638,7 @@ fun:
     description: Turn your image into a blurry, crunchy low quality one
     options:
       image: The image to process, leave empty when replying to a message with an image
-      level: How bad the image should look, default normal
+      level: How bad the image should look, default low
       blur: Blur amount, 0 means no blur, follows level when empty
       compress: Compression artifacts, 0 means none, follows level when empty
     invalid_level: "The bot doesn't have that level! Please pick one of `low`, `normal`, `ultra`, `wtf` or `hi`."

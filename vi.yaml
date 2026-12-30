@@ -1639,7 +1639,7 @@ fun:
     description: Biến ảnh của bạn thành ảnh low quality, vừa mờ vừa vỡ nét
     options:
       image: Ảnh cần xử lý, bỏ trống nếu bạn đang reply một tin nhắn có ảnh
-      level: Mức độ xấu của ảnh, mặc định là normal
+      level: Mức độ xấu của ảnh, mặc định là low
       blur: Độ mờ, 0 là không làm mờ, bỏ trống thì theo level
       compress: Độ nén vỡ ảnh, 0 là không nén, bỏ trống thì theo level
     invalid_level: "Bot không có mức này! Hãy chọn một trong các mức `low`, `normal`, `ultra`, `wtf` hoặc `hi`."
