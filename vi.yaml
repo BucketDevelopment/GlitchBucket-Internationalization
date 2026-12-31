@@ -1651,7 +1651,7 @@ fun:
   cat_wish:
     description: Ước gì được làm mèo, khỏi đi làm, khỏi đi học, chỉ cần...
     options:
-      meow: Điều bạn muốn làm khi được làm mèo, tối đa 200 ký tự
+      meow: ờm hong biết nữa, gõ gì tuỳ thích
       togif: Gửi ảnh dưới dạng GIF, mặc định là true
     empty: "Bạn chưa nhập nội dung! Hãy viết điều bạn muốn làm khi được làm mèo."
     too_long: "Nội dung dài quá! Bot chỉ nhận tối đa 200 ký tự, hãy rút ngắn lại rồi thử tiếp."
