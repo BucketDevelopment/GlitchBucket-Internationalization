@@ -1653,7 +1653,7 @@ fun:
       meow: um idk type what u like
       togif: Send the image as a GIF, default true
     empty: "You haven't written anything! Please tell the bot what you would do as a cat."
-    too_long: "That's too long! The bot only accepts up to 200 characters, please shorten it and try again."
+    too_long: "That's too long! The bot only accepts up to 2000 characters, please shorten it and try again."
     failed: "The bot couldn't create the image. Please try again in a few minutes!"
   quote:
     cannot_read_message: "You don't have permission to read that message, so the bot can't quote it. Please pick a message from a channel you can see!"
